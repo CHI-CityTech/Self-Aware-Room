@@ -2,11 +2,20 @@
 
 Primary repository for the CHI Self-Aware Room (SAR) project.
 
-Last updated: 2026-07-31 dbs
+Last updated: 2026-12-07
 
 ## Current State
 
 This repository now contains active computational scaffolding, formal computational specifications, and subsystem-oriented implementation folders.
+
+## Start Here
+
+- [Project overview and documentation map](docs/README.md)
+- [Publications and online access](publications/README.md)
+- [Current opportunities for students and collaborators](docs/opportunities/README.md)
+- [Research and project portfolio](docs/research/RESEARCH_AND_PROJECT_PORTFOLIO.md)
+- [Sensor inventory and computational mapping](docs/sensors/SAR_Sensor_Inventory_and_Computational_Mapping_V1_2026-08-03.md)
+- [SAR issue tracker](https://github.com/CHI-CityTech/Self-Aware-Room/issues)
 
 ## Quick Start (Computational Baseline)
 
@@ -31,6 +40,10 @@ Teams assigned to Self-Aware Room:
 The documentation set is organized as a multi-track hierarchy.
 
 - [docs/README.md](docs/README.md): top-level documentation index and conventions.
+- [docs/opportunities](docs/opportunities): participation guides for students and other collaborators.
+- [docs/research](docs/research): research workspaces, proposals, and project portfolio.
+- [publications](publications): downloadable publications and links to their online records.
+- [docs/sensors](docs/sensors): sensor inventory, taxonomy, and validation documentation.
 - [docs/computational](docs/computational): Doc-ID-governed computational architecture and implementation specifications.
 - [docs/audio](docs/audio): audio-system design and integration documentation.
 - [docs/video](docs/video): video/projection and media-pipeline documentation.
@@ -44,10 +57,9 @@ The documentation set is organized as a multi-track hierarchy.
 - Track baseline system goals for July and extension work for August.
 - Consolidate room-system documentation and integration standards.
 
-## Inventory List for integration of purchases
+## Inventory
 
-[Inventory final: this will hold all inventory when finished](https://docs.google.com/spreadsheets/d/1xlmzvB_z3JYaaETMTt0t8i_Rfrj9V4yKD3l8Fw04o0s/edit?usp=sharing)  
-[OAA Inventory List to pull from and integrate with the main list](https://docs.google.com/spreadsheets/d/1Y4ND_M3c1ZKv1S4Bs0K1mHY8vtbBrymCsntErgicCTM/edit?usp=sharing)
+The [OAA inventory spreadsheet](https://docs.google.com/spreadsheets/d/1Y4ND_M3c1ZKv1S4Bs0K1mHY8vtbBrymCsntErgicCTM/edit?usp=sharing) is the live source of truth for equipment. The [inventory integration spreadsheet](https://docs.google.com/spreadsheets/d/1xlmzvB_z3JYaaETMTt0t8i_Rfrj9V4yKD3l8Fw04o0s/edit?usp=sharing) supports purchase integration. Check current availability with the project lead before planning work around specific hardware.
 
 ## Related Repositories
 
@@ -76,6 +88,7 @@ The documentation set is organized as a multi-track hierarchy.
 ## Repository Layout
 
 - docs/: architecture, roadmap, and subsystem documentation tracks.
+- publications/: downloadable papers and related publication records.
 - operations/: active planning and execution materials.
 - src/: source code for SAR computational pipeline components and demos.
 - workstreams/: stream-specific trackers and handoff notes.
@@ -93,8 +106,3 @@ The documentation set is organized as a multi-track hierarchy.
 1. Confirm canonical SAR workstreams and owners.
 2. Add the first systems map and integration conventions.
 3. Migrate or reference active Summer 2026 materials from CHI-StudentResearch where appropriate.
-
-## Reading
-
-[System Architecture: Self-Aware Room](https://academicworks.cuny.edu/ny_pubs/1394/)  
-[The Self-Aware Room: A Framework for Operational Self-Awareness in Evolvable Blended Environments](https://academicworks.cuny.edu/ny_pubs/1398/)  
