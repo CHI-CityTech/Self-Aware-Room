@@ -1,0 +1,2308 @@
+WEBVTT
+
+00:06:53.000 --> 00:06:55.000
+Jabber Bin KIbria: Good afternoon, Professor.
+
+00:07:01.000 --> 00:07:04.000
+David Smith: Duty calls! Hi, how are you, Jabbar?
+
+00:07:04.000 --> 00:07:06.000
+Jabber Bin KIbria: I'm doing well, how are you?
+
+00:07:05.000 --> 00:07:16.000
+David Smith: I am well, thank you. So, I'm expecting Sunima at any moment, and I'm also expecting, um, Tamini.
+
+00:07:16.000 --> 00:07:23.000
+David Smith: Kazi Tamini, and also… or Tamin? Tamin. No. No, no. No money. No money.
+
+00:07:17.000 --> 00:07:18.000
+Jabber Bin KIbria: Okay.
+
+00:07:20.000 --> 00:07:22.000
+Jabber Bin KIbria: No, Kazi Tomim.
+
+00:07:23.000 --> 00:07:25.000
+Jabber Bin KIbria: No money yet.
+
+00:07:23.000 --> 00:07:28.000
+David Smith: Kazi no money and Kazi Islam, perhaps. We will see.
+
+00:07:28.000 --> 00:07:31.000
+Jabber Bin KIbria: Uh, Kylie said, uh…
+
+00:07:31.000 --> 00:07:36.000
+Jabber Bin KIbria: So second Kazi said he's working, so he probably won't make it.
+
+00:07:34.000 --> 00:07:45.000
+David Smith: No worries on him. Yeah. I mean, he's been in it long. He's not functioning with us right now, but it's nice for him to sort of keep in the loop to sort of see what we're discussing.
+
+00:07:36.000 --> 00:07:37.000
+Jabber Bin KIbria: Yep.
+
+00:07:45.000 --> 00:07:46.000
+Jabber Bin KIbria: Yep.
+
+00:07:46.000 --> 00:07:55.000
+David Smith: So, good. Yeah, so what I wanted to do is to be able to, uh, sort of touch base with where we are on the particular projects.
+
+00:07:55.000 --> 00:07:58.000
+David Smith: Um, I read your stuff.
+
+00:07:58.000 --> 00:08:08.000
+David Smith: And I wanted to consider where we might want this stuff to store. I noticed, for example, that Nomani has, um…
+
+00:08:08.000 --> 00:08:23.000
+David Smith: all of his stuff is on his site, which is forked, so we need to figure out… instead of it being cloned, it's forked, so we want to make sure that, you know, we're doing that. I know you have your own site that you might import into ours, and that makes total sense. Um…
+
+00:08:23.000 --> 00:08:31.000
+David Smith: And then, I think it's time that we start to take a look at the different areas that are, um…
+
+00:08:31.000 --> 00:08:49.000
+David Smith: that are standardized and start to get source code in there, start to get more reliable documentation. I was looking at some of the class diagrams that Kazi had put together in terms of developing data objects, so we want to see if the…
+
+00:08:49.000 --> 00:09:05.000
+David Smith: If we can say that these are appropriate and that we can lock them in and say these are the, these are our, this is our class library and this is where it's going to live and this is how you import it. And then we can start to build.
+
+00:09:05.000 --> 00:09:11.000
+David Smith: out these other things. You were working mostly on the sensor, um…
+
+00:09:11.000 --> 00:09:12.000
+David Smith: um…
+
+00:09:12.000 --> 00:09:15.000
+Jabber Bin KIbria: The environmental sensor, BME680.
+
+00:09:15.000 --> 00:09:18.000
+David Smith: Yes. And also, though, I'm…
+
+00:09:18.000 --> 00:09:21.000
+David Smith: I'm… hold on, I'm dealing with…
+
+00:09:22.000 --> 00:09:35.000
+David Smith: Okay, I'm dealing with other projects going on at the same time, which is why I'm all dressed up. I got to go to a thing. Okay, so that's my thinking on that.
+
+00:09:26.000 --> 00:09:27.000
+Jabber Bin KIbria: Yes, ma'am.
+
+00:09:28.000 --> 00:09:29.000
+Jabber Bin KIbria: This is it.
+
+00:09:35.000 --> 00:09:37.000
+David Smith: And, um…
+
+00:09:38.000 --> 00:09:40.000
+David Smith: I want to check…
+
+00:09:41.000 --> 00:09:46.000
+David Smith: Because if we don't have other people show up, oh, there she is!
+
+00:09:46.000 --> 00:09:47.000
+Jabber Bin KIbria: Hello.
+
+00:09:46.000 --> 00:09:48.000
+David Smith: Hi, Sunima.
+
+00:09:50.000 --> 00:09:54.000
+David Smith: Okay, there she goes. She's going to put on her headphones.
+
+00:09:54.000 --> 00:09:57.000
+David Smith: And we're waiting. Okay.
+
+00:09:57.000 --> 00:09:59.000
+David Smith: Yay, you can hear me?
+
+00:09:58.000 --> 00:09:59.000
+Jabber Bin KIbria: Bye.
+
+00:10:01.000 --> 00:10:04.000
+David Smith: Can you hear? Can you hear us?
+
+00:10:02.000 --> 00:10:05.000
+Sunima Dangol: Just, um, just a moment.
+
+00:10:04.000 --> 00:10:07.000
+David Smith: Yeah, okay, so we wait.
+
+00:10:16.000 --> 00:10:18.000
+Sunima Dangol: Oh my god.
+
+00:10:18.000 --> 00:10:20.000
+Sunima Dangol: Can you hear me?
+
+00:10:19.000 --> 00:10:20.000
+David Smith: Yes.
+
+00:10:20.000 --> 00:10:21.000
+Sunima Dangol: Okay.
+
+00:10:21.000 --> 00:10:22.000
+David Smith: Can you hear us?
+
+00:10:22.000 --> 00:10:23.000
+Sunima Dangol: Yes.
+
+00:10:22.000 --> 00:10:36.000
+David Smith: Excellent, okay, good. So, I'm assuming, uh, Kazi Nomani will be here, but he isn't yet, so we're just gonna sort of start, uh, the conversation. There were a couple of things that I wanted to do today. Um…
+
+00:10:36.000 --> 00:10:53.000
+David Smith: is that I want, I want us to take a look at the the current setup of the SAR room, look at all the issues and make decisions about whether these issues are being handled by particular people, whether they're obsolete and we should just throw them out.
+
+00:10:53.000 --> 00:11:00.000
+David Smith: or whether or whether there's something that we need to modify or or do.
+
+00:11:00.000 --> 00:11:19.000
+David Smith: Um, some of them were assigned to the two of you, so I wanted that, uh, to happen. And Sunima, I was looking for the stuff, but I couldn't find it in… uh, let me just show you where I'm looking, and then you can help me, uh, find it. And then, of course, I'm here to answer any, uh, particular questions and… and to move on to the next steps.
+
+00:11:12.000 --> 00:11:14.000
+Sunima Dangol: Mmhm.
+
+00:11:19.000 --> 00:11:24.000
+David Smith: And what I've been looking at. So let me share my screen.
+
+00:11:24.000 --> 00:11:28.000
+David Smith: I guess I'll use desktop 2.
+
+00:11:28.000 --> 00:11:32.000
+David Smith: And let me go to SAR.
+
+00:11:37.000 --> 00:11:41.000
+David Smith: Okay, so this is the SAR site. Can we see this?
+
+00:11:41.000 --> 00:11:50.000
+Sunima Dangol: Yes. Can you click on the pull request? Because I sent you the pull request since you couldn't find it.
+
+00:11:42.000 --> 00:11:43.000
+Jabber Bin KIbria: Oh, yes.
+
+00:11:42.000 --> 00:11:44.000
+David Smith: Okay, good.
+
+00:11:49.000 --> 00:11:53.000
+David Smith: Ah, there it is. That wasn't there this morning. Was that earlier?
+
+00:11:51.000 --> 00:11:57.000
+Sunima Dangol: Yeah, I just did it, like, 30-ish minutes… oh yeah, 34 minutes ago.
+
+00:11:55.000 --> 00:12:00.000
+David Smith: Yeah, OK, so let's take a look at it. Yeah, 34 minutes, close enough.
+
+00:12:04.000 --> 00:12:07.000
+David Smith: Okay, so describe…
+
+00:12:11.000 --> 00:12:15.000
+David Smith: Okay, so this is the review that we have to take a look at, right?
+
+00:12:15.000 --> 00:12:16.000
+Sunima Dangol: Mm-hmm.
+
+00:12:16.000 --> 00:12:17.000
+David Smith: Okay.
+
+00:12:17.000 --> 00:12:20.000
+David Smith: So, uh…
+
+00:12:21.000 --> 00:12:23.000
+David Smith: Yeah, so…
+
+00:12:23.000 --> 00:12:26.000
+David Smith: Let's see. And.
+
+00:12:32.000 --> 00:12:33.000
+David Smith: Thank you.
+
+00:12:34.000 --> 00:12:36.000
+David Smith: Yeah, but how do I look at it?
+
+00:12:41.000 --> 00:12:43.000
+David Smith: I don't want to go into this deep.
+
+00:12:43.000 --> 00:12:44.000
+David Smith: thing.
+
+00:12:50.000 --> 00:12:52.000
+David Smith: How do I hit this?
+
+00:12:53.000 --> 00:12:54.000
+David Smith: There it is.
+
+00:12:57.000 --> 00:12:59.000
+David Smith: There are no conflicts.
+
+00:13:00.000 --> 00:13:02.000
+David Smith: Sure.
+
+00:13:05.000 --> 00:13:07.000
+David Smith: Hold on, what's this?
+
+00:13:07.000 --> 00:13:09.000
+David Smith: Account services.
+
+00:13:11.000 --> 00:13:17.000
+David Smith: I don't know what that is. What is the 848 area code?
+
+00:13:21.000 --> 00:13:24.000
+Sunima Dangol: But why is it asking area code?
+
+00:13:22.000 --> 00:13:25.000
+David Smith: New Jersey. Okay.
+
+00:13:31.000 --> 00:13:34.000
+David Smith: Okay, so this is what we want to add, right?
+
+00:13:36.000 --> 00:13:39.000
+David Smith: So here is the code.
+
+00:13:43.000 --> 00:13:46.000
+David Smith: Yeah, let's go ahead and merge it. There are no…
+
+00:13:47.000 --> 00:13:49.000
+Sunima Dangol: No conflicts, right?
+
+00:13:48.000 --> 00:13:51.000
+David Smith: There are no conflicts, so, um…
+
+00:13:53.000 --> 00:13:55.000
+David Smith: Merge.
+
+00:13:58.000 --> 00:14:00.000
+David Smith: That's fine. We'll do that.
+
+00:14:03.000 --> 00:14:09.000
+David Smith: Okay. And now this lives. Let me go back to Sarno.
+
+00:14:12.000 --> 00:14:16.000
+David Smith: And so, is that in, uh, source? Where did you put it?
+
+00:14:18.000 --> 00:14:22.000
+Sunima Dangol: I think in a source, can you check it?
+
+00:14:21.000 --> 00:14:22.000
+David Smith: Yep.
+
+00:14:25.000 --> 00:14:28.000
+David Smith: So this is core mics.
+
+00:14:30.000 --> 00:14:33.000
+David Smith: The pi projects are core.
+
+00:14:36.000 --> 00:14:37.000
+Sunima Dangol: Okay.
+
+00:14:37.000 --> 00:14:39.000
+David Smith: What was the name of it?
+
+00:14:41.000 --> 00:14:43.000
+Sunima Dangol: Wait, let me check…
+
+00:14:44.000 --> 00:14:49.000
+David Smith: Because I can do a search that way too. Let me, what am I doing? What am I doing? What am I doing?
+
+00:14:48.000 --> 00:14:55.000
+Sunima Dangol: Can you just type hashtag 16? Because I think I saw the issue 16.
+
+00:14:55.000 --> 00:14:57.000
+David Smith: Okay, um…
+
+00:15:05.000 --> 00:15:08.000
+David Smith: Speech to this one.
+
+00:15:08.000 --> 00:15:12.000
+David Smith: Internship process documentation.
+
+00:15:09.000 --> 00:15:10.000
+Sunima Dangol: Mm-hmm.
+
+00:15:13.000 --> 00:15:18.000
+Sunima Dangol: No, no, no, no, uh-huh. Uh, wait…
+
+00:15:20.000 --> 00:15:24.000
+Sunima Dangol: It's in SR's, no, dogs.
+
+00:15:20.000 --> 00:15:22.000
+David Smith: Oh.
+
+00:15:26.000 --> 00:15:27.000
+David Smith: Docs?
+
+00:15:26.000 --> 00:15:31.000
+Sunima Dangol: I can… no, no, no, SRC, then dogs, and…
+
+00:15:29.000 --> 00:15:32.000
+David Smith: SRC dogs. Okay. Okay.
+
+00:15:31.000 --> 00:15:34.000
+Sunima Dangol: Mm-hmm, and then inside that…
+
+00:15:35.000 --> 00:15:39.000
+Sunima Dangol: there will be, um, SAR apps.
+
+00:15:39.000 --> 00:15:42.000
+David Smith: I only see Mike Pipe Pipeline.
+
+00:15:44.000 --> 00:15:46.000
+David Smith: But this is you.
+
+00:15:46.000 --> 00:15:47.000
+Sunima Dangol: Mm-hmm.
+
+00:15:47.000 --> 00:15:49.000
+David Smith: Is this it?
+
+00:15:49.000 --> 00:15:52.000
+Sunima Dangol: Can you scroll a little bit?
+
+00:15:51.000 --> 00:15:53.000
+David Smith: It says 5 months ago.
+
+00:15:52.000 --> 00:15:55.000
+Sunima Dangol: No, that's not the one.
+
+00:15:54.000 --> 00:15:56.000
+David Smith: Hmm.
+
+00:15:58.000 --> 00:16:00.000
+David Smith: That's all I see.
+
+00:16:00.000 --> 00:16:02.000
+Sunima Dangol: I can send you the link.
+
+00:16:02.000 --> 00:16:06.000
+David Smith: Yeah, send me the link in chat, just so we can find it.
+
+00:16:02.000 --> 00:16:05.000
+Sunima Dangol: Because I can… yeah.
+
+00:16:08.000 --> 00:16:11.000
+David Smith: And then I'll… I got it.
+
+00:16:13.000 --> 00:16:15.000
+David Smith: And that was this.
+
+00:16:14.000 --> 00:16:15.000
+Sunima Dangol: You got it?
+
+00:16:17.000 --> 00:16:20.000
+David Smith: Hold on, let me copy it.
+
+00:16:26.000 --> 00:16:27.000
+David Smith: Copy link.
+
+00:16:27.000 --> 00:16:31.000
+David Smith: Because I don't want to overwrite what we're at here. No.
+
+00:16:31.000 --> 00:16:33.000
+David Smith: Paste.
+
+00:16:36.000 --> 00:16:39.000
+David Smith: Oh, it's in apps. Source apps, right?
+
+00:16:36.000 --> 00:16:37.000
+Sunima Dangol: But.
+
+00:16:38.000 --> 00:16:41.000
+Sunima Dangol: But there's, like, two dogs.
+
+00:16:47.000 --> 00:16:48.000
+David Smith: Hmm.
+
+00:16:56.000 --> 00:17:00.000
+David Smith: Oh, this is a commit behind. Oh, oh, oh.
+
+00:17:00.000 --> 00:17:02.000
+David Smith: Stupid me.
+
+00:17:01.000 --> 00:17:03.000
+Sunima Dangol: Thank you.
+
+00:17:03.000 --> 00:17:04.000
+David Smith: Right.
+
+00:17:04.000 --> 00:17:05.000
+Sunima Dangol: Uh-huh.
+
+00:17:06.000 --> 00:17:08.000
+David Smith: But that's all I have here.
+
+00:17:09.000 --> 00:17:12.000
+David Smith: Maybe I have to merge it. I think I have to merge it.
+
+00:17:12.000 --> 00:17:13.000
+Sunima Dangol: Yes.
+
+00:17:13.000 --> 00:17:16.000
+David Smith: Okay, so let us, uh…
+
+00:17:18.000 --> 00:17:20.000
+David Smith: Merge.
+
+00:17:21.000 --> 00:17:22.000
+David Smith: Help me here.
+
+00:17:24.000 --> 00:17:28.000
+David Smith: Should just be, I thought I could just merge it right here.
+
+00:17:36.000 --> 00:17:39.000
+David Smith: So this one, 17 minutes…
+
+00:17:51.000 --> 00:17:53.000
+Jabber Bin KIbria: Didn't you already merge it?
+
+00:17:53.000 --> 00:17:54.000
+David Smith: I'm sorry?
+
+00:17:53.000 --> 00:17:58.000
+Jabber Bin KIbria: Because there's no… didn't he already merge it because there's no pull request?
+
+00:17:57.000 --> 00:18:01.000
+David Smith: Well, I thought I did… I mean, I committed it.
+
+00:18:01.000 --> 00:18:08.000
+David Smith: But it still says it's 1 behind. I guess that that's just the this particular branch, right?
+
+00:18:08.000 --> 00:18:13.000
+David Smith: It's one behind. Sunima is 78 behind, one ahead.
+
+00:18:13.000 --> 00:18:16.000
+David Smith: And there's the pull request.
+
+00:18:17.000 --> 00:18:20.000
+David Smith: And the pull request is saying…
+
+00:18:17.000 --> 00:18:19.000
+Sunima Dangol: I think you merged it.
+
+00:18:22.000 --> 00:18:26.000
+David Smith: The issue 16, force push, that's fine.
+
+00:18:27.000 --> 00:18:29.000
+David Smith: 24 minutes.
+
+00:18:36.000 --> 00:18:39.000
+David Smith: They're identical, so everything's over.
+
+00:18:44.000 --> 00:18:51.000
+David Smith: And it's merged, so that seems reasonable, but that would be in the issues then, right?
+
+00:18:51.000 --> 00:18:56.000
+David Smith: So we should have issue 1316, right? It's issue 16.
+
+00:19:04.000 --> 00:19:06.000
+David Smith: Those are earlier.
+
+00:19:07.000 --> 00:19:14.000
+David Smith: Well, it's not open… it should… it should be closed, so let's go to self-aware room, let's go to projects…
+
+00:19:14.000 --> 00:19:19.000
+David Smith: Try to put it on here, and if it's not here, then we have to set this up.
+
+00:19:20.000 --> 00:19:22.000
+David Smith: And I don't…
+
+00:19:22.000 --> 00:19:27.000
+David Smith: There's 17, 18, here it is. Wait, 16, right?
+
+00:19:27.000 --> 00:19:29.000
+Sunima Dangol: Yes.
+
+00:19:28.000 --> 00:19:31.000
+David Smith: Yeah, so that's already done.
+
+00:19:31.000 --> 00:19:36.000
+David Smith: And so we just need to find it and then find the documentation.
+
+00:19:37.000 --> 00:19:38.000
+David Smith: So…
+
+00:19:38.000 --> 00:19:45.000
+David Smith: Let me get back to SAR. That wasn't the way to do it. It's the way I did it.
+
+00:19:45.000 --> 00:19:53.000
+Sunima Dangol: Is there, like, an ideal place that I… that I can commit to? Because every time I commit, it goes in a docs.
+
+00:19:53.000 --> 00:19:57.000
+Sunima Dangol: Like, is there any other place, maybe, other…
+
+00:19:55.000 --> 00:19:59.000
+David Smith: Yeah, so this is what I think. Um, I'd like…
+
+00:20:05.000 --> 00:20:09.000
+David Smith: Let's see, who is this? Five months. Yeah, that's something I have to clean up.
+
+00:20:10.000 --> 00:20:11.000
+David Smith: Uh…
+
+00:20:19.000 --> 00:20:20.000
+David Smith: So…
+
+00:20:21.000 --> 00:20:27.000
+David Smith: In Self-Aware Room Docs Research, you can create a folder.
+
+00:20:28.000 --> 00:20:30.000
+David Smith: with your name.
+
+00:20:30.000 --> 00:20:35.000
+David Smith: And you put everything that is yours into that folder.
+
+00:20:35.000 --> 00:20:40.000
+David Smith: And then what we can do is we can move it from that folder out into other places.
+
+00:20:41.000 --> 00:20:46.000
+Sunima Dangol: Okay, even the one from, like, 5 months ago, I put it there, or just start?
+
+00:20:41.000 --> 00:20:42.000
+David Smith: Oh.
+
+00:20:44.000 --> 00:20:58.000
+David Smith: No. Oh, yeah. Yeah. What we want to do is we eventually want to get them into the official documentation when we're ready to. And so that becomes an important part.
+
+00:20:58.000 --> 00:21:05.000
+David Smith: And when at that point, then we would move it out of the research area.
+
+00:21:05.000 --> 00:21:06.000
+Sunima Dangol: Mmhm.
+
+00:21:05.000 --> 00:21:13.000
+David Smith: And, uh, and then make some modifications. The research area then just becomes sort of historical.
+
+00:21:14.000 --> 00:21:24.000
+David Smith: and we can archive it or retire it when we're done with larger projects. But we have. But we have all. Excuse me, boy, I've been hiccuping all day long. We have these.
+
+00:21:25.000 --> 00:21:34.000
+David Smith: we have all of your materials here, and then we distribute it into the other area, and that… that way, you have a single place that you're working on. Now…
+
+00:21:34.000 --> 00:21:42.000
+David Smith: If we get further down the road and we're working in the source library, and you're working on a particular file or something, that needs to go into source.
+
+00:21:42.000 --> 00:21:59.000
+David Smith: And so those will be that that work will merge directly back into the source. But your documents, or the research, or the background, or any of that that you want to add as more explanation can go into these. So, for example.
+
+00:21:59.000 --> 00:22:01.000
+David Smith: um…
+
+00:22:01.000 --> 00:22:06.000
+David Smith: This is the way that Kazi Nomani is doing it, see? So each one of his issues…
+
+00:22:06.000 --> 00:22:10.000
+David Smith: is a folder with all of his material.
+
+00:22:10.000 --> 00:22:11.000
+Sunima Dangol: Hmm, okay.
+
+00:22:10.000 --> 00:22:26.000
+David Smith: He went a little crazy and he used AI to build HTML that you launch and then it shows stuff. So it's a little further down that road. It does need to get into Markdown and back into the places, but I'm perfectly fine with it arriving however you want to provide it.
+
+00:22:27.000 --> 00:22:29.000
+Sunima Dangol: All right.
+
+00:22:28.000 --> 00:22:30.000
+David Smith: So.
+
+00:22:30.000 --> 00:22:40.000
+David Smith: What we're looking at, then, is that you did this, though, right? And where did we put it? I know that we… I'm sorry. Did I leave it open? Here it is. This is you, right?
+
+00:22:41.000 --> 00:22:43.000
+David Smith: So, um…
+
+00:22:44.000 --> 00:22:47.000
+David Smith: So this is a basic piece of code.
+
+00:22:53.000 --> 00:22:56.000
+David Smith: And then, okay, so these, okay.
+
+00:22:56.000 --> 00:23:01.000
+David Smith: Oh, there it is. Okay, so you are using data object, which is part of our core, right?
+
+00:23:02.000 --> 00:23:05.000
+David Smith: And is that the actual, um…
+
+00:23:05.000 --> 00:23:18.000
+David Smith: child? Is that the actual… I don't mean child, I mean the abstract class? Because I think data object, from what I was looking at, is just an enumeration saying that there are different types of data objects. Is that the way that works?
+
+00:23:18.000 --> 00:23:19.000
+Sunima Dangol: Yep.
+
+00:23:19.000 --> 00:23:20.000
+David Smith: Okay.
+
+00:23:25.000 --> 00:23:28.000
+David Smith: And then there's our class. Okay.
+
+00:23:30.000 --> 00:23:42.000
+Sunima Dangol: For this one, I just used the keyboard text predictor, because that was the issue that you gave me, right? I didn't use any voice, I didn't use any temperature, just the keyboard.
+
+00:23:40.000 --> 00:23:49.000
+David Smith: Yes, exactly right. We're dealing with the most primitive of types of communication, which are symbols for letters.
+
+00:23:49.000 --> 00:24:06.000
+David Smith: Right. And that's the easiest. It's the lowest bandwidth. It's not, it doesn't have to synchronize in time. It just reads the text as it finds it, or we upload the text as we find it. So that is a very useful place to start. And that then becomes our keyboard.
+
+00:24:06.000 --> 00:24:10.000
+David Smith: text sensor, right?
+
+00:24:10.000 --> 00:24:17.000
+David Smith: Now, is this set up that it also accepts all the different control, command, alt, option variants as well?
+
+00:24:17.000 --> 00:24:23.000
+Sunima Dangol: Yes, I did that, and also, like, while typing, I, um…
+
+00:24:23.000 --> 00:24:29.000
+Sunima Dangol: let's say somebody's typing the word, it won't show up, like, I added the buffer time.
+
+00:24:25.000 --> 00:24:26.000
+David Smith: Mm-hmm.
+
+00:24:29.000 --> 00:24:30.000
+David Smith: Right.
+
+00:24:29.000 --> 00:24:38.000
+Sunima Dangol: And a little bit above, yeah. So, do you want me to remove that, or, like, just as soon as the person types?
+
+00:24:31.000 --> 00:24:33.000
+David Smith: Okay, I see.
+
+00:24:38.000 --> 00:24:41.000
+Sunima Dangol: It's supposed to show in the screen.
+
+00:24:41.000 --> 00:24:45.000
+David Smith: Well, we had the different variants, right? So we had…
+
+00:24:45.000 --> 00:24:50.000
+David Smith: One, anytime you hit a key, that's the data package, and it hits the screen.
+
+00:24:48.000 --> 00:24:49.000
+Sunima Dangol: Uh-huh.
+
+00:24:50.000 --> 00:24:52.000
+David Smith: Two.
+
+00:24:51.000 --> 00:24:52.000
+Sunima Dangol: Mm.
+
+00:24:53.000 --> 00:25:00.000
+David Smith: We don't send the data package until we get a white space or a period or a punctuation, right?
+
+00:25:00.000 --> 00:25:09.000
+David Smith: And that we may have to consider with hyphens because is a hyphen and a compound word also two words or is it one word?
+
+00:25:09.000 --> 00:25:23.000
+David Smith: questions. I'm not saying that any one is in particular correct at the moment. Um, and then the third one is that we're doing sentences, or paragraphs, rather, which means that we wait until the return.
+
+00:25:23.000 --> 00:25:31.000
+David Smith: So, what I would do, I think, is that unless we don't give it the escape character.
+
+00:25:24.000 --> 00:25:25.000
+Sunima Dangol: Yeah.
+
+00:25:31.000 --> 00:25:41.000
+David Smith: Um, that it sits there. What I might see is that you could put, but this is, this is further down the road.
+
+00:25:41.000 --> 00:25:45.000
+David Smith: You've been wait. You know I've been waiting for 2 min. Are you going to finish?
+
+00:25:45.000 --> 00:26:01.000
+David Smith: But that to me is more user interface, not the basic stuff. What we're looking at is that I don't think that we want to build a timeout in there as the core package because we've already defining time as keystrokes. We're not defining them in terms of.
+
+00:26:02.000 --> 00:26:10.000
+David Smith: number of seconds, or minutes, or milliseconds. We're defining them as an event, and that event is either one keystroke.
+
+00:26:10.000 --> 00:26:23.000
+David Smith: Or it's a set of one or more keystrokes followed by a space or punctuation, or it's one or more keystrokes that are followed by a return.
+
+00:26:23.000 --> 00:26:36.000
+David Smith: And those are the exit conditions. I don't… if… I think that what we would do is, if we needed to do that, we would wrap that around the primitive. I don't think we want to build that into the primitive itself.
+
+00:26:36.000 --> 00:26:40.000
+David Smith: at the moment, because that's not the type of input.
+
+00:26:40.000 --> 00:26:49.000
+David Smith: Imagine that we had a keyboard that's just out there, and people are allowed to pound on the keyboard. However, they want.
+
+00:26:49.000 --> 00:26:55.000
+David Smith: I don't think we want to make any assumption about the length of time for a timeout.
+
+00:26:55.000 --> 00:27:09.000
+David Smith: For an application, maybe for this particular use, we use your basic object, but then we wrap that with a timer, and then the timer is what's communicating with the person, not the underlying, um…
+
+00:27:09.000 --> 00:27:24.000
+David Smith: class structure itself. We want to… we want to keep them separate. We want to avoid entanglements, and we may have other, more dynamic reasons that we want to have a timeout, like we're in the next scene, and everything's changed, and this doesn't make any sense.
+
+00:27:24.000 --> 00:27:42.000
+David Smith: Other times, we might want it to be by seconds. We don't want to program all that into the basic text parser, because we're doing with an L0. And what you're suggesting is that there's some kind of a semantics or awareness that, oh, I'm waiting on information and I haven't gotten any yet.
+
+00:27:42.000 --> 00:27:46.000
+David Smith: But it doesn't know, it really shouldn't know.
+
+00:27:46.000 --> 00:28:03.000
+David Smith: Well, maybe it does. I'm sorry I'm thinking about it. It's the the upstream application shouldn't know until the message is sent. So if the message is waiting for the white note key. the white key, and we and we walk away for 2 months, and we come back.
+
+00:28:03.000 --> 00:28:17.000
+David Smith: it's never even received information that it's… that we've started the letter yet, right? It's… so I think that's a somewhat long-winded way of me coming back and saying, I… no, I don't think we need to have the timeout.
+
+00:28:17.000 --> 00:28:23.000
+David Smith: You could include it with a flag, you could do that, but it doesn't really necessarily fit.
+
+00:28:23.000 --> 00:28:41.000
+David Smith: uh, some of the other areas we're working with, though it might, if we want to generalize event. So, this is actually good. So, Jabir, you are working in another event-based, where your time is based on polling for a change in temperature, humidity, pressure, whatever the…
+
+00:28:41.000 --> 00:28:44.000
+David Smith: Whatever they are, right?
+
+00:28:43.000 --> 00:28:49.000
+Jabber Bin KIbria: Yeah, a delta or a heartbeat or, like, a specific time.
+
+00:28:49.000 --> 00:28:57.000
+Jabber Bin KIbria: Uh, like, after 5 seconds, it will pull without… even if the temperature or humidity didn't change.
+
+00:28:55.000 --> 00:29:04.000
+David Smith: Okay. So it seems to me under the hood, though, that both of you are using event triggered.
+
+00:29:04.000 --> 00:29:25.000
+David Smith: structures, and therefore, on some level, you need to share some similar class library, which is that we have the basic data object. I think that's the top abstract class. And then we have to. We have to either subclass or build an interface contract.
+
+00:29:05.000 --> 00:29:06.000
+Jabber Bin KIbria: Yes.
+
+00:29:17.000 --> 00:29:19.000
+Jabber Bin KIbria: Yes.
+
+00:29:25.000 --> 00:29:27.000
+David Smith: that says…
+
+00:29:27.000 --> 00:29:38.000
+David Smith: This is way… this is an event-based, and so we… we hold stuff until the event is triggered, in which case we send it.
+
+00:29:38.000 --> 00:29:55.000
+David Smith: In your case, Jabra, it's just you're waiting for a change in temperature. And if it's, I guess if it's fluctuating like this, it's not doing anything, but if it goes up to here, it crosses the threshold, it triggers it. And so there is a possibility that you could be storing a bunch of stuff that isn't released by the threshold.
+
+00:29:49.000 --> 00:29:50.000
+Jabber Bin KIbria: Yes.
+
+00:29:55.000 --> 00:30:10.000
+David Smith: We don't need to worry about that, because we're only sending the one event at the threshold, but we may want to be able to configure that system in such a way that we receive a whole package. Like, maybe we only want it once a day.
+
+00:30:10.000 --> 00:30:21.000
+David Smith: And then we get a whole file. Oh, it changed 17 different times during the day. We don't know about that yet. What we really want to know, though, is what is the base, you know, what is the base data package, and what does it hold?
+
+00:30:21.000 --> 00:30:23.000
+Jabber Bin KIbria: Yes, uh…
+
+00:30:21.000 --> 00:30:25.000
+David Smith: So I think that's what we want to. Yeah. Go ahead.
+
+00:30:23.000 --> 00:30:24.000
+Jabber Bin KIbria: Oh.
+
+00:30:25.000 --> 00:30:28.000
+Jabber Bin KIbria: Uh, if you go to, uh, docs…
+
+00:30:31.000 --> 00:30:34.000
+Jabber Bin KIbria: Uh, the, uh, the top one.
+
+00:30:35.000 --> 00:30:37.000
+Jabber Bin KIbria: Yep, uh, sensors…
+
+00:30:40.000 --> 00:30:43.000
+Jabber Bin KIbria: Um… and source?
+
+00:30:46.000 --> 00:30:51.000
+Jabber Bin KIbria: There's a frames dot like frames Python.
+
+00:30:52.000 --> 00:30:54.000
+Jabber Bin KIbria: What do you call it, file?
+
+00:30:54.000 --> 00:30:55.000
+Jabber Bin KIbria: which…
+
+00:30:55.000 --> 00:30:56.000
+David Smith: Mm-hmm.
+
+00:30:55.000 --> 00:31:01.000
+Jabber Bin KIbria: Which is for my base class size selected.
+
+00:31:01.000 --> 00:31:02.000
+David Smith: Mm-hmm.
+
+00:31:01.000 --> 00:31:06.000
+Jabber Bin KIbria: Multiple sensor can share this exact frame.
+
+00:31:08.000 --> 00:31:20.000
+David Smith: What I would like to do here, this is just my own, and it just is helpful, is if we have global class libraries that we're importing that are part of the Python, or something that's imported.
+
+00:31:20.000 --> 00:31:30.000
+David Smith: they should be in one section, and then I would take the data classes, because these are specific to SAR.
+
+00:31:30.000 --> 00:31:31.000
+Jabber Bin KIbria: Yep.
+
+00:31:30.000 --> 00:31:35.000
+David Smith: Then we're importing, and those should be separated out in some way.
+
+00:31:35.000 --> 00:31:41.000
+David Smith: like typing numbers in ABC, I'm assuming, are all part of the base library.
+
+00:31:41.000 --> 00:31:47.000
+David Smith: And but the data classes, data classes is us, right? Sar data classes.
+
+00:31:47.000 --> 00:31:48.000
+Jabber Bin KIbria: Thank you.
+
+00:31:48.000 --> 00:32:00.000
+David Smith: So, I think what we need to do is we need to… we need to include SAR on the front of some of these definitions, so that we always know when they're ours, as opposed to when they're someone else's.
+
+00:32:00.000 --> 00:32:14.000
+David Smith: Anyway, that's a notation I'll deal with later. But, um, I think what we want to be able to do is to say, can we assemble these basic data classes using the shared classes, and from that.
+
+00:32:14.000 --> 00:32:21.000
+David Smith: Make sure that your… both of your codes are drawing from the same, uh, basic event class thing.
+
+00:32:21.000 --> 00:32:27.000
+David Smith: So I think if we look at this, if I go into, uh, back into Docs…
+
+00:32:28.000 --> 00:32:30.000
+David Smith: Core…
+
+00:32:33.000 --> 00:32:35.000
+David Smith: Contracts.
+
+00:32:36.000 --> 00:32:39.000
+David Smith: Models, I think that's where it is.
+
+00:32:39.000 --> 00:32:42.000
+David Smith: Well, this is models.py.
+
+00:32:44.000 --> 00:32:48.000
+David Smith: So where did that import it? I'm sorry I went away from that before.
+
+00:32:50.000 --> 00:32:54.000
+David Smith: Data classes. Okay, so…
+
+00:32:54.000 --> 00:32:55.000
+David Smith: Exactly.
+
+00:32:56.000 --> 00:33:00.000
+David Smith: Do we have any of those in source yet? I don't think we do.
+
+00:33:04.000 --> 00:33:09.000
+David Smith: Oh, yeah, well, it's all here. It's all in source. Okay? So.
+
+00:33:09.000 --> 00:33:11.000
+David Smith: Core contracts.
+
+00:33:16.000 --> 00:33:26.000
+David Smith: So here's the class object with the enum. Here's the data object. So this is this is the abstract class. I'm assuming it's abstract.
+
+00:33:29.000 --> 00:33:31.000
+David Smith: And then, um…
+
+00:33:34.000 --> 00:33:36.000
+David Smith: And here's the event.
+
+00:33:37.000 --> 00:33:42.000
+David Smith: So, are we using this event also, or…
+
+00:33:44.000 --> 00:33:46.000
+Jabber Bin KIbria: Um…
+
+00:33:46.000 --> 00:33:50.000
+David Smith: We don't have to. I'm just care. I'm just. I mean, I'm just.
+
+00:33:47.000 --> 00:33:49.000
+Jabber Bin KIbria: Oh, no.
+
+00:33:49.000 --> 00:33:53.000
+Jabber Bin KIbria: Currently, I don't think currently we're using that, no.
+
+00:33:51.000 --> 00:33:58.000
+David Smith: Yeah, I don't think so either. So, this is what I want to do, uh, for the next…
+
+00:33:53.000 --> 00:33:54.000
+Jabber Bin KIbria: Jim.
+
+00:33:58.000 --> 00:34:01.000
+David Smith: Um, task for both of you.
+
+00:34:01.000 --> 00:34:04.000
+David Smith: Is to take a look at the code.
+
+00:34:04.000 --> 00:34:20.000
+David Smith: Take a look at the class libraries as are defined here and see if you can translate some of the classes that you may have created internally and subclass them or interface them from the stuff that's in the.
+
+00:34:20.000 --> 00:34:23.000
+David Smith: In this particular contracts.
+
+00:34:23.000 --> 00:34:27.000
+David Smith: These are the areas that.
+
+00:34:27.000 --> 00:34:28.000
+David Smith: Um…
+
+00:34:28.000 --> 00:34:47.000
+David Smith: That we want to make sure that we're all using at the… and that we're subclassing them, or we're doing it all in sort of the same way. We're very early in this. We have plenty of time at the moment to make a mistake and realize that this isn't efficient enough, let's back out and redefine it.
+
+00:34:47.000 --> 00:34:51.000
+David Smith: But we really won't know that until we actually try to use it.
+
+00:34:51.000 --> 00:35:08.000
+David Smith: So I think what I want to do is for the next two is to take a look at the code that you've already written. And Sunima, I want your code. We want to start to build it into source as well.
+
+00:35:08.000 --> 00:35:24.000
+David Smith: Because the code you're current is not living in source. And we want to see if other people can pull your code, use it, and use it correctly. So I think that's the major goal in terms of the code that we have now is.
+
+00:35:24.000 --> 00:35:29.000
+David Smith: Can we start to reconcile so that our class library is starting to become well-defined?
+
+00:35:29.000 --> 00:35:36.000
+David Smith: I've been working on this with no money. And let me go back into it.
+
+00:35:36.000 --> 00:35:38.000
+David Smith: What was it in docs?
+
+00:35:42.000 --> 00:35:44.000
+David Smith: Was it here? No.
+
+00:35:45.000 --> 00:35:47.000
+David Smith: Experiment.
+
+00:35:45.000 --> 00:35:47.000
+Jabber Bin KIbria: No, for mine.
+
+00:35:47.000 --> 00:35:49.000
+David Smith: I'm sorry?
+
+00:35:49.000 --> 00:35:50.000
+Jabber Bin KIbria: Oh.
+
+00:35:49.000 --> 00:35:52.000
+David Smith: Now I'm looking for Nomani's.
+
+00:35:55.000 --> 00:35:57.000
+Jabber Bin KIbria: It was under research, I think.
+
+00:35:56.000 --> 00:35:58.000
+David Smith: Yeah, it's right here.
+
+00:36:01.000 --> 00:36:04.000
+David Smith: Right. So, issue 23…
+
+00:36:04.000 --> 00:36:06.000
+David Smith: is…
+
+00:36:06.000 --> 00:36:15.000
+David Smith: the object model proposal that he's declaring. And so I want you to take a look at this.
+
+00:36:15.000 --> 00:36:20.000
+David Smith: And I'm just going to put the link right here.
+
+00:36:20.000 --> 00:36:23.000
+David Smith: Actually, I'm going to —.
+
+00:36:25.000 --> 00:36:27.000
+David Smith: Yeah, so…
+
+00:36:27.000 --> 00:36:32.000
+David Smith: This is the object model proposal.
+
+00:36:32.000 --> 00:36:36.000
+David Smith: So you can find it, but I'm just going to paste it right into chat here.
+
+00:36:37.000 --> 00:36:39.000
+David Smith: And, um…
+
+00:36:39.000 --> 00:36:45.000
+David Smith: So you can take a look at the proposal, see if there are questions or things. I'm developing my own list as well.
+
+00:36:45.000 --> 00:36:56.000
+David Smith: But right now, we're sort of in the beginnings of implementation with multiple teams, multiple pipelines. We need to make sure that we're not all traveling in different directions.
+
+00:36:56.000 --> 00:37:06.000
+David Smith: So I think that's what we want to do, is see, can we loop back and use these basic classes, start to consider what we're dealing with? So, for example, Sonima…
+
+00:37:06.000 --> 00:37:22.000
+David Smith: It is text. It's not audio, right? These are completely different types of inputs. However, something that's audio could be converted into something that becomes text, and then it could, then it can flow into the text pipeline because we've converted it to text.
+
+00:37:23.000 --> 00:37:38.000
+David Smith: So I think those are the things that we want to work with right now is to make sure that these work. I'm going to pull some diagrams and stuff because I found, let's see, where is the…
+
+00:37:39.000 --> 00:37:42.000
+David Smith: Yeah, there's the README. Is there a start here?
+
+00:37:43.000 --> 00:37:48.000
+David Smith: Look forward, let me start here, yeah. So if I launch HTML.
+
+00:37:51.000 --> 00:37:53.000
+David Smith: Uh…
+
+00:37:54.000 --> 00:37:56.000
+David Smith: Actually.
+
+00:37:56.000 --> 00:38:00.000
+David Smith: What I did is I went to GitHub.
+
+00:38:00.000 --> 00:38:02.000
+David Smith: GitHub.
+
+00:38:03.000 --> 00:38:07.000
+David Smith: And self-aware room.
+
+00:38:07.000 --> 00:38:09.000
+David Smith: Okay. Bye.
+
+00:38:12.000 --> 00:38:15.000
+David Smith: self-aware room docs.
+
+00:38:21.000 --> 00:38:23.000
+David Smith: I'd like to hear.
+
+00:38:21.000 --> 00:38:23.000
+Jabber Bin KIbria: Under research.
+
+00:38:23.000 --> 00:38:27.000
+David Smith: You're right. I kept going for experiments, forgetting.
+
+00:38:27.000 --> 00:38:32.000
+David Smith: Okay, if I just go into the model proposal, and I launch from.
+
+00:38:32.000 --> 00:38:34.000
+David Smith: I launched from…
+
+00:38:35.000 --> 00:38:42.000
+David Smith: here, then I get, then I'm in as proposal. So you can get directly into these findings.
+
+00:38:42.000 --> 00:38:47.000
+David Smith: These are. This is sort of what he's talking about.
+
+00:38:47.000 --> 00:38:56.000
+David Smith: Different types of fields and methods. And what we want to be able to do is to make sure that…
+
+00:39:02.000 --> 00:39:06.000
+David Smith: I'm not sure the time context.
+
+00:39:07.000 --> 00:39:12.000
+David Smith: Provenance. See? And then execution. I'm not sure what this means.
+
+00:39:14.000 --> 00:39:16.000
+David Smith: Um, yeah.
+
+00:39:16.000 --> 00:39:18.000
+David Smith: Yes.
+
+00:39:18.000 --> 00:39:34.000
+David Smith: But this is a data object. And so we want to see, will this work for you, or will it not work for you? And when I say work, I mean it, it flows in easy. All of the fields that you've been using can be mapped into fields that have been defined by this.
+
+00:39:35.000 --> 00:39:41.000
+David Smith: Um, but what I'm missing is that this is a… this is a time context.
+
+00:39:41.000 --> 00:39:56.000
+David Smith: And I'm not sure if a streaming data object is going to be different than an event-based data object. That's a decision that we have to make, is where do we bifurcate into these two different areas?
+
+00:39:56.000 --> 00:40:14.000
+David Smith: And so that then becomes a question that I want you to grapple with by saying, can I use these libraries? They're sitting in source, so you can, you know, pull a new branch and get your stuff in there and see, can I.
+
+00:40:14.000 --> 00:40:23.000
+David Smith: Can I generate the code in such a way that I can use the basic data objects as we have them?
+
+00:40:24.000 --> 00:40:26.000
+David Smith: I think that's the next step.
+
+00:40:26.000 --> 00:40:28.000
+David Smith: Or a next step.
+
+00:40:28.000 --> 00:40:34.000
+David Smith: I will go ahead and build some issues for those to get to you.
+
+00:40:34.000 --> 00:40:40.000
+David Smith: And, yeah, so that's what I think I have right here.
+
+00:40:40.000 --> 00:40:52.000
+David Smith: And then I wanted to touch base on what we're doing next. And the way I wanted to do that is I wanted to go to the issues in Self-Aware Room.
+
+00:40:52.000 --> 00:40:55.000
+David Smith: and take a look at them.
+
+00:40:55.000 --> 00:40:57.000
+David Smith: And see if…
+
+00:40:57.000 --> 00:41:11.000
+David Smith: I mean the ones that are not the either of you, of course, are not you, but ones that may have been assigned to you. I want to see. Do these make sense? Are they done? Do we have to do something else, etc. So let's go there right now, and.
+
+00:41:11.000 --> 00:41:15.000
+David Smith: Let's see. So these are the issues.
+
+00:41:20.000 --> 00:41:24.000
+David Smith: And so I think you did this, didn't you?
+
+00:41:26.000 --> 00:41:28.000
+Jabber Bin KIbria: No, I use proof, sir.
+
+00:41:27.000 --> 00:41:37.000
+David Smith: Yeah, so I added this, like, 7 hours ago. So it's in the repository, or is it… because I'm noticing this, notice this is in your…
+
+00:41:38.000 --> 00:41:45.000
+David Smith: The link you gave is going to your repository, not to our repository.
+
+00:41:38.000 --> 00:41:39.000
+Jabber Bin KIbria: Oh.
+
+00:41:44.000 --> 00:41:53.000
+Jabber Bin KIbria: Yes, you already merged it. Currently, I'm not using the fork anymore because you say to clone it.
+
+00:41:52.000 --> 00:41:53.000
+David Smith: Okay.
+
+00:41:53.000 --> 00:41:57.000
+Jabber Bin KIbria: But yes, it's already been marked.
+
+00:41:56.000 --> 00:42:02.000
+David Smith: So this is in our sensor source SAR envelope BME680.
+
+00:42:01.000 --> 00:42:03.000
+Jabber Bin KIbria: Yes.
+
+00:42:02.000 --> 00:42:06.000
+David Smith: I'm just checking. I believe you, but I'm still checking.
+
+00:42:05.000 --> 00:42:07.000
+Jabber Bin KIbria: No, no, of course.
+
+00:42:07.000 --> 00:42:10.000
+David Smith: Main dock sensors.
+
+00:42:11.000 --> 00:42:12.000
+David Smith: I don't know.
+
+00:42:12.000 --> 00:42:15.000
+David Smith: Main docs.
+
+00:42:15.000 --> 00:42:18.000
+David Smith: Sensors…
+
+00:42:18.000 --> 00:42:22.000
+David Smith: And that is these things, right?
+
+00:42:21.000 --> 00:42:24.000
+Jabber Bin KIbria: Uh, it should be under source.
+
+00:42:24.000 --> 00:42:25.000
+David Smith: Oh, under source.
+
+00:42:26.000 --> 00:42:29.000
+Jabber Bin KIbria: Yes, the receiver pipe.
+
+00:42:29.000 --> 00:42:31.000
+David Smith: this.
+
+00:42:33.000 --> 00:42:35.000
+David Smith: Okay, good.
+
+00:42:36.000 --> 00:42:38.000
+David Smith: Great.
+
+00:42:38.000 --> 00:42:41.000
+David Smith: Okay, so I guess what I have to say for that…
+
+00:42:41.000 --> 00:42:44.000
+David Smith: is done.
+
+00:42:48.000 --> 00:42:50.000
+David Smith: Issues. Okay.
+
+00:42:51.000 --> 00:42:53.000
+David Smith: So this one.
+
+00:42:54.000 --> 00:42:56.000
+David Smith: I'm going to close.
+
+00:42:57.000 --> 00:42:59.000
+David Smith: Okay.
+
+00:43:00.000 --> 00:43:04.000
+David Smith: Now we're down to 15.
+
+00:43:04.000 --> 00:43:09.000
+David Smith: evaluate the feedback. This was.
+
+00:43:11.000 --> 00:43:14.000
+David Smith: No money, so I'm gonna skip over these.
+
+00:43:14.000 --> 00:43:18.000
+David Smith: I'm thinking we're moving along with those.
+
+00:43:19.000 --> 00:43:24.000
+David Smith: This looks like a Gabriel and Tsunema.
+
+00:43:24.000 --> 00:43:30.000
+David Smith: And this was probably earlier, right? We opened it in July, and I think we did this, didn't we?
+
+00:43:27.000 --> 00:43:32.000
+Sunima Dangol: Yeah, I think we did it. We did it. Yeah, about to close it.
+
+00:43:30.000 --> 00:43:32.000
+David Smith: And…
+
+00:43:32.000 --> 00:43:34.000
+David Smith: Yeah, so I'm just looking…
+
+00:43:36.000 --> 00:43:40.000
+David Smith: So what I'm not seeing, though, is…
+
+00:43:43.000 --> 00:43:45.000
+David Smith: Did we document it?
+
+00:43:52.000 --> 00:43:54.000
+Sunima Dangol: No, I don't think we did it.
+
+00:43:54.000 --> 00:43:58.000
+David Smith: Yeah, so that part we need, right? So, um…
+
+00:43:56.000 --> 00:43:58.000
+Sunima Dangol: Yeah.
+
+00:43:59.000 --> 00:44:12.000
+David Smith: I'm just going to add a comment. Identify the documentation that describes this and place it appropriately into GitHub.
+
+00:44:15.000 --> 00:44:17.000
+David Smith: comment.
+
+00:44:17.000 --> 00:44:19.000
+David Smith: Okay.
+
+00:44:19.000 --> 00:44:21.000
+David Smith: And then, um…
+
+00:44:21.000 --> 00:44:26.000
+David Smith: So I'm just working my way down. Develop UML component and sequence diagrams.
+
+00:44:27.000 --> 00:44:35.000
+Sunima Dangol: I do have the rough sketch, but do you want me to put it in GitHub as well, or do you want to review it, or…
+
+00:44:34.000 --> 00:44:49.000
+David Smith: I think what we do is for now, because we don't have 6,000 programmers each working on a separate piece. If you if you merge it into where we were talking about, let me.
+
+00:44:51.000 --> 00:44:56.000
+David Smith: I don't want to get out of self-awareness to this.
+
+00:45:02.000 --> 00:45:03.000
+David Smith: Uh-huh.
+
+00:45:05.000 --> 00:45:07.000
+David Smith: Oops.
+
+00:45:07.000 --> 00:45:09.000
+David Smith: Here.
+
+00:45:09.000 --> 00:45:12.000
+David Smith: If we go into Docs…
+
+00:45:12.000 --> 00:45:15.000
+David Smith: Research.
+
+00:45:15.000 --> 00:45:17.000
+David Smith: Build yourself a folder.
+
+00:45:17.000 --> 00:45:25.000
+David Smith: And you just put it all in there. And you know, and you'll notice that Nomani does it by issue.
+
+00:45:18.000 --> 00:45:20.000
+Sunima Dangol: Oh, okay.
+
+00:45:25.000 --> 00:45:43.000
+David Smith: So I think that's a useful way. All the stuff, you just cram it in there. That's our research. And then we will evaluate it from here, and then we can drag it to, or copy it into places when we finalize it. And then we all have access to it. We know that these are tasks that.
+
+00:45:30.000 --> 00:45:31.000
+Sunima Dangol: All right.
+
+00:45:43.000 --> 00:45:51.000
+David Smith: were sort of completed, and then you link to it in the issue, right? You just say, done, here's the link.
+
+00:45:51.000 --> 00:45:54.000
+David Smith: And then we can evaluate those together.
+
+00:45:54.000 --> 00:45:55.000
+Sunima Dangol: Okay.
+
+00:45:54.000 --> 00:45:57.000
+David Smith: Is that reasonable for both of you?
+
+00:45:57.000 --> 00:45:59.000
+David Smith: Okay.
+
+00:45:58.000 --> 00:46:08.000
+Jabber Bin KIbria: Quick question, Professor. Currently, I have everything under censored. Do you want me to also move it to research under my name?
+
+00:45:59.000 --> 00:46:01.000
+David Smith: Yeah, of course.
+
+00:46:07.000 --> 00:46:09.000
+David Smith: Um…
+
+00:46:09.000 --> 00:46:16.000
+David Smith: I think I want to think about those as two different levels. So if it's under sensor, it means that we…
+
+00:46:16.000 --> 00:46:21.000
+David Smith: Evaluated and we're willing to try it out as part of the overall package.
+
+00:46:21.000 --> 00:46:27.000
+David Smith: I think we can definitely provide the stuff for the 680. Is that the number?
+
+00:46:27.000 --> 00:46:29.000
+David Smith: Whatever the…
+
+00:46:28.000 --> 00:46:31.000
+Jabber Bin KIbria: Uh, 680, yes. Maybe 680.
+
+00:46:29.000 --> 00:46:34.000
+David Smith: Yeah, so I think all the stuff on the 680 is done.
+
+00:46:34.000 --> 00:46:39.000
+David Smith: Except that you're still waiting for some of the boards to come back, or things, or…
+
+00:46:38.000 --> 00:46:44.000
+Jabber Bin KIbria: Uh, yes, uh, that's what I wanted to show you, uh, which I've done.
+
+00:46:42.000 --> 00:46:45.000
+David Smith: Okay, let me… let me stop my share, and let me…
+
+00:46:45.000 --> 00:46:48.000
+Jabber Bin KIbria: Oh, I have it physically, so…
+
+00:46:47.000 --> 00:46:51.000
+David Smith: Oh, you're just going to show it there. Woo! He's cute!
+
+00:46:48.000 --> 00:46:49.000
+Sunima Dangol: Okay.
+
+00:46:49.000 --> 00:46:50.000
+Jabber Bin KIbria: Yeah.
+
+00:46:49.000 --> 00:46:54.000
+Sunima Dangol: That's so tiny!
+
+00:46:51.000 --> 00:46:53.000
+Jabber Bin KIbria: So…
+
+00:46:53.000 --> 00:46:58.000
+Jabber Bin KIbria: Uh, this is the board I got. I don't know if you can see it.
+
+00:46:53.000 --> 00:46:55.000
+David Smith: Hi there.
+
+00:46:55.000 --> 00:46:57.000
+David Smith: Uh-huh.
+
+00:46:57.000 --> 00:46:59.000
+David Smith: I can see it, I can see it, yeah.
+
+00:46:58.000 --> 00:47:00.000
+Sunima Dangol: Yeah, I can see it.
+
+00:46:58.000 --> 00:46:59.000
+Jabber Bin KIbria: Oh.
+
+00:46:59.000 --> 00:47:03.000
+Jabber Bin KIbria: And, uh, I've shouldered all the parts.
+
+00:47:03.000 --> 00:47:06.000
+David Smith: Oh, he's so pretty.
+
+00:47:04.000 --> 00:47:06.000
+Jabber Bin KIbria: You're just…
+
+00:47:06.000 --> 00:47:10.000
+Jabber Bin KIbria: So yes, it's working.
+
+00:47:08.000 --> 00:47:16.000
+David Smith: Let me ask a question now, because we talked about this. How long did it take you to do that?
+
+00:47:11.000 --> 00:47:12.000
+Jabber Bin KIbria: Sure.
+
+00:47:16.000 --> 00:47:21.000
+Jabber Bin KIbria: It was my first time working with the hot gun.
+
+00:47:21.000 --> 00:47:22.000
+David Smith: Yeah.
+
+00:47:21.000 --> 00:47:24.000
+Jabber Bin KIbria: Oh, it took a while.
+
+00:47:23.000 --> 00:47:28.000
+David Smith: Yeah, and we can buy them for $35 pre-assembled, yes?
+
+00:47:29.000 --> 00:47:34.000
+Jabber Bin KIbria: I think 18, 19, from 8 to 4, yeah.
+
+00:47:31.000 --> 00:47:33.000
+David Smith: Yeah, okay.
+
+00:47:33.000 --> 00:47:44.000
+David Smith: That's what we want to do. I mean, I want to go through this whole process because we may very well want to manufacture some of these, but when we get to the point where it's like, okay, it's…
+
+00:47:44.000 --> 00:47:49.000
+David Smith: $12 in parts, and I spent two hours.
+
+00:47:49.000 --> 00:47:54.000
+David Smith: assembling it, it probably makes sense to buy the part for $18.
+
+00:47:54.000 --> 00:48:01.000
+Jabber Bin KIbria: I think just because I have the experience now, I can probably do it faster.
+
+00:48:00.000 --> 00:48:01.000
+David Smith: Mm-hmm.
+
+00:48:01.000 --> 00:48:07.000
+Jabber Bin KIbria: I… I think it's gonna be a little cheaper to make it by hand.
+
+00:48:06.000 --> 00:48:08.000
+David Smith: Okay.
+
+00:48:07.000 --> 00:48:09.000
+Jabber Bin KIbria: Uh…
+
+00:48:09.000 --> 00:48:17.000
+Jabber Bin KIbria: But, yeah, I also have the boards, like, I have 8 more boards, so if you have 8 more sensors, I can definitely finish it.
+
+00:48:17.000 --> 00:48:20.000
+David Smith: Oh yeah, well, uh, I think I bought 10.
+
+00:48:20.000 --> 00:48:23.000
+David Smith: And I gave you two. Did I give you two?
+
+00:48:21.000 --> 00:48:28.000
+Jabber Bin KIbria: Yes. So, the two… another one, which I saw the… I don't know what's the…
+
+00:48:26.000 --> 00:48:28.000
+David Smith: Yeah.
+
+00:48:28.000 --> 00:48:34.000
+Jabber Bin KIbria: So, you… the RD… the ESP you gave me… sorry, let me turn off the blur.
+
+00:48:34.000 --> 00:48:35.000
+David Smith: Mm-hmm.
+
+00:48:39.000 --> 00:48:43.000
+David Smith: Oh, let me… I don't know if I allowed share. Hold on.
+
+00:48:44.000 --> 00:48:50.000
+Sunima Dangol: And that sensor is for the humidity, temperature, and…
+
+00:48:50.000 --> 00:48:56.000
+Jabber Bin KIbria: Uh, pressure… humidity… uh, humidity, temperature, pressure, and gas.
+
+00:48:51.000 --> 00:48:53.000
+Sunima Dangol: Uh, sure.
+
+00:48:56.000 --> 00:48:57.000
+David Smith: Right.
+
+00:48:56.000 --> 00:48:59.000
+Sunima Dangol: Yes, oh wow, okay.
+
+00:48:57.000 --> 00:48:59.000
+Jabber Bin KIbria: like, particle…
+
+00:48:59.000 --> 00:49:01.000
+Jabber Bin KIbria: Just for details.
+
+00:48:59.000 --> 00:49:02.000
+David Smith: Yeah, uh, this, uh, yeah.
+
+00:49:00.000 --> 00:49:01.000
+Sunima Dangol: Mm-hmm.
+
+00:49:02.000 --> 00:49:14.000
+Jabber Bin KIbria: But, uh, yeah, I think you can see it now. So, the ESP you gave me was having some problem with breadboard, as I showed you before, so I… yes, and I… I shouldered it.
+
+00:49:09.000 --> 00:49:11.000
+David Smith: As… yes.
+
+00:49:14.000 --> 00:49:16.000
+Jabber Bin KIbria: In a real board.
+
+00:49:15.000 --> 00:49:17.000
+David Smith: I see the jumpers, yeah.
+
+00:49:17.000 --> 00:49:21.000
+Jabber Bin KIbria: Yes, and uh… I have connected the BME, too.
+
+00:49:21.000 --> 00:49:22.000
+David Smith: Mm-hmm.
+
+00:49:21.000 --> 00:49:25.000
+Jabber Bin KIbria: And the heat problem we had.
+
+00:49:25.000 --> 00:49:26.000
+Jabber Bin KIbria: Okay.
+
+00:49:26.000 --> 00:49:31.000
+Jabber Bin KIbria: Oh, I solved it by turning the sensor the other way around from USP.
+
+00:49:30.000 --> 00:49:32.000
+David Smith: Ah, okay.
+
+00:49:32.000 --> 00:49:37.000
+Jabber Bin KIbria: Uh, I'll just print a new 3D, uh, casing for it.
+
+00:49:36.000 --> 00:49:38.000
+David Smith: Mm-hmm.
+
+00:49:37.000 --> 00:49:40.000
+Jabber Bin KIbria: And yeah, it's working.
+
+00:49:40.000 --> 00:49:46.000
+David Smith: And we may also want to consider if we're making measurements.
+
+00:49:46.000 --> 00:50:01.000
+David Smith: Once they're in the case, we probably want to set a couple next to each other, let them run, look for deviations, and maybe have different form factors to see if there is some kind of an incremental heat buildup, or something like that.
+
+00:50:01.000 --> 00:50:02.000
+Jabber Bin KIbria: The…
+
+00:50:02.000 --> 00:50:10.000
+David Smith: Another question that we have is, do we want to consider these as one sensor, as four sensors?
+
+00:50:12.000 --> 00:50:13.000
+Jabber Bin KIbria: How, um…
+
+00:50:12.000 --> 00:50:18.000
+David Smith: Because we have 4 different streams. We recognize humidity can change…
+
+00:50:18.000 --> 00:50:20.000
+David Smith: And temperature may not.
+
+00:50:20.000 --> 00:50:36.000
+David Smith: And so… and also that they're… they're like our eyes and our ears, right? We're… we have some heat sensitivity, or we have some moisture sensitivity. We have this as people. They're really separate. I mean, they… they have some relationship to each other, but they're really…
+
+00:50:36.000 --> 00:50:43.000
+David Smith: you know, separate streams. Does it make sense down the road? I'm just posing this as a question.
+
+00:50:43.000 --> 00:50:47.000
+David Smith: that we separate these out.
+
+00:50:48.000 --> 00:50:58.000
+David Smith: earlier, and then just show that there's a correlation because they're coming off the same sensor, or do we allow these to be packaged as part of the same data object?
+
+00:50:58.000 --> 00:51:12.000
+David Smith: it's a question I don't have an answer at the moment. It's something we want to think about. Um, we can always recognize, we can split it out if we need it, and if it's split out, um…
+
+00:51:12.000 --> 00:51:28.000
+David Smith: we might have other devices that are also measuring temperature in different ways, because we have infrared, right? So we have infrared cameras. Uh… there… we may want to be able to just work with the infrared. I see it as sort of a six of…
+
+00:51:18.000 --> 00:51:19.000
+Jabber Bin KIbria: Yep.
+
+00:51:28.000 --> 00:51:34.000
+David Smith: one half dozen of another type of a type of an answer for this particular.
+
+00:51:34.000 --> 00:51:51.000
+David Smith: set of measurements, but what we're doing is we're making early decisions that are going to impact the way that the overall system is going to work, because we're making assumptions that we have to stick with, or we have to break later. So that's sort of.
+
+00:51:51.000 --> 00:51:54.000
+David Smith: Well, that's sort of the question at this particular point.
+
+00:51:54.000 --> 00:51:57.000
+Jabber Bin KIbria: Um, another…
+
+00:51:57.000 --> 00:52:08.000
+Jabber Bin KIbria: thing, uh… what I was thinking is, because we have, like, multiple sensors, is it better to, like, all the environmental…
+
+00:52:08.000 --> 00:52:17.000
+Jabber Bin KIbria: Well, we only have one environmental, but if we have, like, other type of sensor, I don't know, like, 3-axis sensor, gyroscope.
+
+00:52:13.000 --> 00:52:14.000
+David Smith: And.
+
+00:52:17.000 --> 00:52:18.000
+David Smith: Mm-hmm.
+
+00:52:17.000 --> 00:52:22.000
+Jabber Bin KIbria: Do you want to put all of them in a single custom made board?
+
+00:52:22.000 --> 00:52:24.000
+Jabber Bin KIbria: So…
+
+00:52:24.000 --> 00:52:27.000
+Jabber Bin KIbria: That we can, like, say…
+
+00:52:25.000 --> 00:52:26.000
+David Smith: Really?
+
+00:52:27.000 --> 00:52:28.000
+Jabber Bin KIbria: One.
+
+00:52:28.000 --> 00:52:33.000
+Jabber Bin KIbria: Like, one board is giving us all the information we need from one place.
+
+00:52:33.000 --> 00:52:35.000
+Jabber Bin KIbria: And…
+
+00:52:34.000 --> 00:52:36.000
+David Smith: It's…
+
+00:52:35.000 --> 00:52:38.000
+Jabber Bin KIbria: Instead of separating all of them.
+
+00:52:36.000 --> 00:52:52.000
+David Smith: Yeah, it's certainly a possibility, because we already anticipated that the Esp. 32 can handle multiple sensors and not run out of it. But if we do that, we still should also have the opportunity to have individual sensors.
+
+00:52:46.000 --> 00:52:48.000
+Jabber Bin KIbria: Mmhm.
+
+00:52:52.000 --> 00:53:03.000
+David Smith: And then I would say, Jabbar, that this is something that we don't know the answer to yet until we start to see which sensors are actually meaningful to us and which aren't.
+
+00:53:02.000 --> 00:53:04.000
+Jabber Bin KIbria: Mm-hmm.
+
+00:53:03.000 --> 00:53:05.000
+David Smith: Currently.
+
+00:53:05.000 --> 00:53:07.000
+David Smith: We're not concerned about…
+
+00:53:07.000 --> 00:53:22.000
+David Smith: what the data actually are. What we're concerned about is that the data are able to be moved through the different parts of the pipeline. And I'm assuming you did that, Sunima, in the L01234 in your text.
+
+00:53:22.000 --> 00:53:31.000
+David Smith: That they're flowing through. Do we have class diagrams for L0 stuff or is that something that.
+
+00:53:23.000 --> 00:53:24.000
+Sunima Dangol: Yeah.
+
+00:53:31.000 --> 00:53:34.000
+David Smith: We need to include…
+
+00:53:34.000 --> 00:53:39.000
+Sunima Dangol: I am working on it, that's why I didn't commit it to you.
+
+00:53:36.000 --> 00:53:46.000
+David Smith: Okay, okay, okay, no worries, no worries, no worries. I just… it was just a question about where we are, um, because it seems to me that we should have an LX…
+
+00:53:46.000 --> 00:53:56.000
+David Smith: which is a child, I mean, it's the parent abstract, and then from that, we get an L0, L1, L2, L3, L4, L5, and they're all…
+
+00:53:56.000 --> 00:54:07.000
+David Smith: Uh, they all have some inheritance. We just have to decide what those inheritances are. So maybe thinking about what the basic abstract child class is.
+
+00:54:07.000 --> 00:54:09.000
+David Smith: for the L series.
+
+00:54:09.000 --> 00:54:22.000
+David Smith: is going to be an important one to work on next. I don't know if Nomani has done it or not, so when I run into him, I'll find out more, but that's where we are right now.
+
+00:54:23.000 --> 00:54:24.000
+David Smith: Um…
+
+00:54:24.000 --> 00:54:26.000
+David Smith: So…
+
+00:54:26.000 --> 00:54:41.000
+David Smith: I see some choices. I mean, first of all, the one issue is just let's see if these class, if the if the class definitions that Nomani provided work for us, whether there are things that we don't understand, whether there are things that are extra.
+
+00:54:41.000 --> 00:54:53.000
+David Smith: Whether there are things that need to be changed, that would be what you want to do, is to see that you can adapt these into your own code.
+
+00:54:53.000 --> 00:55:10.000
+David Smith: Um, we need to come up with an intermediate data object type, I think, that separates it into the streaming. The way that I had divided it was that we have stuff that's streaming. In other words, it's constantly coming, and therefore we have to come up with ways of snipping it.
+
+00:55:10.000 --> 00:55:27.000
+David Smith: Um, we have events in which we're just constantly waiting, and then when something shows up, we put it away, and then we have something that's already integrated into the computer, so it doesn't have to go through L0. This, for example, would be the text or the microphones in NEMA, because.
+
+00:55:27.000 --> 00:55:36.000
+David Smith: We're not using Arduinos for those. And that means that the L0 capture that an Arduino is doing has to be done in the computer.
+
+00:55:37.000 --> 00:55:40.000
+Jabber Bin KIbria: Uh, quick question, Professor. Uh…
+
+00:55:38.000 --> 00:55:40.000
+David Smith: No.
+
+00:55:40.000 --> 00:55:45.000
+Jabber Bin KIbria: Can we, Mike, also be, like, an event-based, because it can only…
+
+00:55:45.000 --> 00:55:47.000
+Jabber Bin KIbria: Like, it…
+
+00:55:47.000 --> 00:55:50.000
+Jabber Bin KIbria: Suppose it only turns on when you speak to it.
+
+00:55:50.000 --> 00:55:55.000
+David Smith: So that would be… what I would call that is an interruptible streaming.
+
+00:55:56.000 --> 00:56:07.000
+David Smith: So, because we can always say that any of these can be turned on or off, and then what we do is we build a threshold or a button that turns it on, but once it's on, it's streaming.
+
+00:56:07.000 --> 00:56:12.000
+David Smith: Right? We're not, like, waiting for the event. We can't wait for the end of the stream.
+
+00:56:12.000 --> 00:56:13.000
+Jabber Bin KIbria: Hmm.
+
+00:56:12.000 --> 00:56:22.000
+David Smith: Because we might have to operate, so we have to have a way of being able to slice the stream in real time. And that's, to me, what differentiates between event and stream.
+
+00:56:18.000 --> 00:56:20.000
+Jabber Bin KIbria: You like the noise?
+
+00:56:23.000 --> 00:56:28.000
+David Smith: I think about it in music is that sound is a stream.
+
+00:56:28.000 --> 00:56:31.000
+David Smith: Music and music are events. I'm just showing you.
+
+00:56:37.000 --> 00:56:51.000
+David Smith: So this, you know, this is event-based notation. You can play it fast, you can play it slow, you can jump around, but it's defined by all the individual events that put together the piece. So these are events.
+
+00:56:51.000 --> 00:56:58.000
+David Smith: And what we do is like a keyboard. Here's my keyboard.
+
+00:56:58.000 --> 00:57:10.000
+David Smith: So with a keyboard and playing the notes, these are events. I hit a key, and now the system knows that it received an event.
+
+00:57:10.000 --> 00:57:21.000
+David Smith: And then I let go, it's not streaming it. I mean, there's gonna be some loop, but it's not streaming the fact that there are no events. It's not doing anything. It's waiting, and then I hit another key.
+
+00:57:21.000 --> 00:57:25.000
+David Smith: It sends another event, and if I hit two keys, it has to send two events.
+
+00:57:25.000 --> 00:57:28.000
+David Smith: And so that's, I guess.
+
+00:57:28.000 --> 00:57:34.000
+David Smith: Because I come out of the music side, I think about those as sort of two different things.
+
+00:57:34.000 --> 00:57:38.000
+David Smith: We also have data that are.
+
+00:57:38.000 --> 00:57:53.000
+David Smith: that are raw, what I call raw, is that we need to interpret it further down. That's like the microphone, right? You're talking into a microphone, it's just a waveform. Has no meaning, we don't know if it's voice or anything, we're just measuring numbers over time.
+
+00:57:54.000 --> 00:58:09.000
+David Smith: Um, and so that's raw. We have to put it through OCR, or we have to do something to give it some, uh, semantical… Hold on one sec. Okay, Sam, good. Have a good one. You too. We have a lot of ideas, but I'll tell them to you next time. Yeah, write them down. I'm very interested. Um…
+
+00:58:09.000 --> 00:58:10.000
+David Smith: So, uh…
+
+00:58:11.000 --> 00:58:26.000
+David Smith: But if it's a keyboard, then we're already embedding it with meaning, because this key is the letter A, and this key is the letter J, and therefore we don't have to put it through an interpretation.
+
+00:58:26.000 --> 00:58:36.000
+David Smith: I could also send a text through visual, right? I could take a page and put it up on a camera, and then it runs the OCR, converts it to text.
+
+00:58:36.000 --> 00:58:53.000
+David Smith: That too is raw. But if it's a serial file full of ASCII, then it's already interpreted. So we we need to be careful about whether we already have symbolic information that's stored in the sensor or whether it's something that we have to extract at a at a later.
+
+00:58:53.000 --> 00:58:55.000
+David Smith: phase.
+
+00:58:55.000 --> 00:59:07.000
+David Smith: And that's why I like these as starting points, because they're… they're low frequency, we can sort of think about how they function, and um…
+
+00:59:08.000 --> 00:59:24.000
+David Smith: Well, I guess, what's the interpretation? There's not much interpretation, Jabra, from yours. There's a number, and then it changes to another number, and that's the value, that's the direct value, because we're measuring temperature. But if we were measuring speed of temperature change.
+
+00:59:24.000 --> 00:59:35.000
+David Smith: then that means we can't just rely on individual values. We have to collect them, timestamp them, measure the difference, measure this, and from that, we can get.
+
+00:59:31.000 --> 00:59:32.000
+Jabber Bin KIbria: Yep.
+
+00:59:35.000 --> 00:59:45.000
+David Smith: more symbolic information about rate of rise, for example, or something. So, those are the things that we want to think about carefully as we're doing this initial acquisition.
+
+00:59:45.000 --> 00:59:52.000
+David Smith: So here's my question. Do you want to move on to another sensor?
+
+00:59:52.000 --> 00:59:54.000
+David Smith: Either of you?
+
+00:59:54.000 --> 00:59:56.000
+David Smith: Or…
+
+00:59:56.000 --> 00:59:58.000
+Jabber Bin KIbria: Um…
+
+00:59:58.000 --> 01:00:08.000
+David Smith: you want to finish. I mean, you should finish this particular task. But you know we have a we have 20 or 30 different sensors that we can also move towards as well.
+
+01:00:09.000 --> 01:00:24.000
+David Smith: So you don't have to answer the question quite yet, but these are the areas, you know, as both of you know, I want you to work in the areas that's most beneficial to your learning, you know, or to your improvement.
+
+01:00:24.000 --> 01:00:40.000
+David Smith: And so I want you to think about that particular area. And I don't want to hold you too much longer. I'm already almost it's already almost an hour. So and I want to let you go on the hour. So let me just bring it back here.
+
+01:00:40.000 --> 01:00:44.000
+David Smith: Let's just look at the issues.
+
+01:00:44.000 --> 01:00:46.000
+David Smith: Um…
+
+01:00:49.000 --> 01:00:57.000
+David Smith: This is not either of you, so I'm going to ignore it. OK.
+
+01:00:57.000 --> 01:01:00.000
+David Smith: That is not you.
+
+01:01:04.000 --> 01:01:06.000
+Sunima Dangol: WML.
+
+01:01:06.000 --> 01:01:08.000
+David Smith: I'm sorry?
+
+01:01:08.000 --> 01:01:13.000
+Sunima Dangol: One, two, three, four, five, six. One is mine.
+
+01:01:13.000 --> 01:01:17.000
+David Smith: 1, 2, 3, 4, 5. Develop UML component. Yes.
+
+01:01:20.000 --> 01:01:31.000
+David Smith: That are not the core data class diagrams being reviewed in 23. Yes, okay, so that's what you're doing. So this is outside of Nomani's area, and um…
+
+01:01:31.000 --> 01:01:38.000
+David Smith: Stage, handoff, sequence. Yes, so this is the L stuff.
+
+01:01:47.000 --> 01:01:51.000
+David Smith: Now it's in ready. Is that? Well, that was July. Okay.
+
+01:01:53.000 --> 01:02:00.000
+David Smith: Develop UML component sequence. I did that on October 31st. Okay, yeah. Is there any questions or anything right here?
+
+01:02:01.000 --> 01:02:05.000
+Sunima Dangol: I'm creating 3 different UML charts, right?
+
+01:02:06.000 --> 01:02:08.000
+David Smith: Yes.
+
+01:02:08.000 --> 01:02:09.000
+Sunima Dangol: Okay.
+
+01:02:08.000 --> 01:02:09.000
+David Smith: Yep.
+
+01:02:09.000 --> 01:02:13.000
+Sunima Dangol: Alright, that was the only question I had, because I'm…
+
+01:02:10.000 --> 01:02:11.000
+David Smith: Yep.
+
+01:02:12.000 --> 01:02:28.000
+David Smith: Okay, okay, good. So that that's good. You work with this. We take a look at the Nomani definitions of the base class areas. See if we can integrate his library into your code.
+
+01:02:13.000 --> 01:02:15.000
+Sunima Dangol: Okay.
+
+01:02:28.000 --> 01:02:35.000
+David Smith: and that it works. That's what we want to be able to do. Both of you are using an event-based.
+
+01:02:35.000 --> 01:02:37.000
+David Smith: data object.
+
+01:02:37.000 --> 01:02:50.000
+David Smith: And so, we need to be able to come up with a definition for the difference between an event-based, a streaming, um, an intermediate, whatever we're calling it, and.
+
+01:02:50.000 --> 01:03:04.000
+David Smith: see if they all are going to function. We want to share as many of the common parameters in the same field as possible, only subclassing those areas that are different.
+
+01:03:04.000 --> 01:03:13.000
+David Smith: And we also want to investigate whether we want to do these as inheritance or as interface. These are the big questions.
+
+01:03:17.000 --> 01:03:20.000
+David Smith: Any other questions right now?
+
+01:03:21.000 --> 01:03:24.000
+Jabber Bin KIbria: Uh, no question, Professor, but uh…
+
+01:03:22.000 --> 01:03:24.000
+Sunima Dangol: No.
+
+01:03:25.000 --> 01:03:35.000
+Jabber Bin KIbria: the, like, I'm working on the, as I told you before, the universal controller for, uh, Lumra and other games that…
+
+01:03:33.000 --> 01:03:36.000
+David Smith: Yes, I know you're working on that as well.
+
+01:03:36.000 --> 01:03:38.000
+Jabber Bin KIbria: just so…
+
+01:03:38.000 --> 01:03:47.000
+Jabber Bin KIbria: Instead of using a camera, I was thinking about using Ampu 6050, the gyroscope.
+
+01:03:47.000 --> 01:03:49.000
+Jabber Bin KIbria: Sensor.
+
+01:03:49.000 --> 01:03:52.000
+David Smith: For position and location.
+
+01:03:52.000 --> 01:04:01.000
+Jabber Bin KIbria: Yes, so suppose if I move my hand, uh, the cursor will also move, but it will not depend on the camera.
+
+01:03:53.000 --> 01:03:55.000
+David Smith: So, so they…
+
+01:03:55.000 --> 01:03:57.000
+David Smith: Oh, okay.
+
+01:04:01.000 --> 01:04:16.000
+David Smith: Okay, and is the gyroscope mounted to your hand then? Yeah, okay, so you're wearing a ring or a wristband or something in your palm. I love that idea of thinking how that works. What you may also want to find out.
+
+01:04:04.000 --> 01:04:06.000
+Jabber Bin KIbria: Uh, yes.
+
+01:04:11.000 --> 01:04:12.000
+Jabber Bin KIbria: Yep.
+
+01:04:16.000 --> 01:04:21.000
+David Smith: Because if we do that, everyone's phone has a gyroscope.
+
+01:04:20.000 --> 01:04:22.000
+Jabber Bin KIbria: Thank you.
+
+01:04:21.000 --> 01:04:25.000
+David Smith: Is there a way that we can use the phone as a controller as well?
+
+01:04:26.000 --> 01:04:37.000
+David Smith: very often, what I'm seeing… and, I mean, this becomes more difficult because of keeping up with, um, currency and stuff like that, but…
+
+01:04:37.000 --> 01:04:53.000
+David Smith: If you have a if you have an audience of 50, we have 50 free cameras, 50 free microphones, 100 free speakers, 50 free display screens, 50 flashlights. See what I'm saying is that.
+
+01:04:53.000 --> 01:04:54.000
+Jabber Bin KIbria: Yep.
+
+01:04:53.000 --> 01:05:09.000
+David Smith: If we can get the phone to be part of a member of the participation, that would be a really big thing. I'm not even thinking about doing it right now, but when you are thinking about this, you might want to consider, because someone then could just play the game, because here we are, I'm playing my game.
+
+01:05:10.000 --> 01:05:11.000
+David Smith: um…
+
+01:05:11.000 --> 01:05:13.000
+David Smith: I don't know.
+
+01:05:13.000 --> 01:05:19.000
+David Smith: But I would definitely investigate that. And then it seems to me that a gyroscope is a sensor.
+
+01:05:19.000 --> 01:05:20.000
+Jabber Bin KIbria: Yep.
+
+01:05:20.000 --> 01:05:30.000
+David Smith: And so we we attach gyroscopes to part moving parts of the set. You know things like that. Maybe you're already thinking about that.
+
+01:05:20.000 --> 01:05:23.000
+Jabber Bin KIbria: Uh, um, as of…
+
+01:05:26.000 --> 01:05:27.000
+Jabber Bin KIbria: Thank you.
+
+01:05:30.000 --> 01:05:36.000
+Jabber Bin KIbria: Yeah, I've seen, uh, you have some… some gyroscope chips in the inventory, too?
+
+01:05:37.000 --> 01:05:43.000
+Jabber Bin KIbria: Uh, that is the same as VME chip, so it doesn't have a PCB.
+
+01:05:43.000 --> 01:05:47.000
+Jabber Bin KIbria: So we have to… if we want to use it, we have to make our own.
+
+01:05:50.000 --> 01:05:52.000
+David Smith: Do we have that on the, um…
+
+01:05:52.000 --> 01:05:57.000
+Jabber Bin KIbria: We have that on the list, the sensor list.
+
+01:05:55.000 --> 01:06:00.000
+David Smith: Okay, let me pull it up. Let me go to Drive.
+
+01:06:06.000 --> 01:06:10.000
+David Smith: Did that in the wrong place? Oh, no, I didn't. It was right there.
+
+01:06:26.000 --> 01:06:28.000
+David Smith: Is it up here? I'm sorry.
+
+01:06:28.000 --> 01:06:36.000
+Jabber Bin KIbria: Uh, I'm looking for it. Uh, the… it should say MPU6050, something like that.
+
+01:06:41.000 --> 01:06:44.000
+David Smith: MPU, 1 of 11.
+
+01:06:45.000 --> 01:06:47.000
+David Smith: computation.
+
+01:06:48.000 --> 01:06:50.000
+David Smith: Let me…
+
+01:06:51.000 --> 01:06:54.000
+David Smith: Where's the MPU in there?
+
+01:06:55.000 --> 01:06:59.000
+David Smith: MP, there it is. Oh, compute. Yeah.
+
+01:07:08.000 --> 01:07:11.000
+David Smith: I don't see an MPU.
+
+01:07:12.000 --> 01:07:16.000
+Jabber Bin KIbria: Is it an updated one? Um…
+
+01:07:17.000 --> 01:07:21.000
+David Smith: Oh, absolute orientation. Is it the BN065?
+
+01:07:20.000 --> 01:07:23.000
+Jabber Bin KIbria: Oh, maybe that's the one I was looking at, sorry.
+
+01:07:23.000 --> 01:07:27.000
+David Smith: I think it's this one, because this is .
+
+01:07:25.000 --> 01:07:29.000
+Jabber Bin KIbria: Yes, that's also just the chip, yeah.
+
+01:07:29.000 --> 01:07:35.000
+David Smith: Right, yeah, accelerator, gyro, mag. Okay, this is, I have 10 of them.
+
+01:07:38.000 --> 01:07:43.000
+David Smith: So yes, if you want to move in that direction, I'm happy to, you know, sign some of those out as well.
+
+01:07:44.000 --> 01:07:45.000
+Jabber Bin KIbria: Okay.
+
+01:07:45.000 --> 01:07:49.000
+David Smith: And Sunima, what are you thinking?
+
+01:07:52.000 --> 01:07:59.000
+Sunima Dangol: So, about the hardware, like, um, you guys are making your own sensors and everything from scratch?
+
+01:07:59.000 --> 01:08:21.000
+David Smith: Not all of them. We have we have evaluation units as well. And in fact, what we did when I found out that the all of the temperatures I got were just the sensor without the package, we went to SparkFun and we bought a couple. So that's the way I would prefer. Let's not let's experiment with the sensor that's already manufactured by someone with with all the parts.
+
+01:08:21.000 --> 01:08:37.000
+David Smith: And then if we find that it works and we like it, then we can look at fabricating it. So if you want to pick one of the sensors, I'm perfectly happy to do that for you. And if it's just the sensor part without the evaluation unit.
+
+01:08:37.000 --> 01:08:42.000
+David Smith: Then I'll order evaluation units and get those to you.
+
+01:08:43.000 --> 01:08:45.000
+Sunima Dangol: Okay.
+
+01:08:45.000 --> 01:08:50.000
+Sunima Dangol: And how many sensors, like, do you have limit of the sensors, or we can go crazy?
+
+01:08:49.000 --> 01:09:01.000
+David Smith: We can go crazy, and they don't have to be on this list. If there are other sensors I'm missing, or sensors that are yellow, right, like the ambient light and UV sensor module.
+
+01:09:01.000 --> 01:09:03.000
+David Smith: Um…
+
+01:09:03.000 --> 01:09:05.000
+David Smith: We… oh.
+
+01:09:05.000 --> 01:09:10.000
+David Smith: Yeah, we didn't get any, but if you want, we can look at the LTR. Let's take a look.
+
+01:09:12.000 --> 01:09:20.000
+David Smith: There's zero in stock, and we're not able to accept back orders, so that's the same thing that was there. That's why I didn't buy it.
+
+01:09:20.000 --> 01:09:24.000
+David Smith: It's because of that. But there are others, you know.
+
+01:09:21.000 --> 01:09:30.000
+Sunima Dangol: And the inventory… I was searching on GitHub, like, but how do I search for that inventory, or it's just your private?
+
+01:09:29.000 --> 01:09:31.000
+David Smith: Oh, this list? Let me show you.
+
+01:09:31.000 --> 01:09:33.000
+Sunima Dangol: Yeah.
+
+01:09:32.000 --> 01:09:37.000
+David Smith: And let's see. So here is self aware room.
+
+01:09:38.000 --> 01:09:40.000
+David Smith: And…
+
+01:09:40.000 --> 01:09:42.000
+David Smith: Inventory, right here.
+
+01:09:41.000 --> 01:09:44.000
+Sunima Dangol: Ah, okay, okay, summer.
+
+01:09:43.000 --> 01:09:48.000
+David Smith: It's a it's a Google Doc. I don't have it in Github itself. It links to a Google Doc.
+
+01:09:48.000 --> 01:09:50.000
+Sunima Dangol: Mm-hmm. Okay.
+
+01:09:48.000 --> 01:09:51.000
+David Smith: But it's just right in the root readme.
+
+01:09:51.000 --> 01:09:53.000
+Sunima Dangol: Yeah, I was just looking at that.
+
+01:09:51.000 --> 01:09:52.000
+David Smith: Thank you.
+
+01:09:53.000 --> 01:10:05.000
+David Smith: Okay. So why don't you take a look, see if there's something in there that's of interest to you. If you have another idea, that'd be fine. Since you already worked with audio, we have these MEMS. Let me show you the MEMS.
+
+01:10:06.000 --> 01:10:10.000
+David Smith: And then I'm gonna let you go because I have to move to my next meeting.
+
+01:10:16.000 --> 01:10:21.000
+David Smith: Wait. Let's get this up high enough. Wait. Yikes!
+
+01:10:22.000 --> 01:10:26.000
+David Smith: There we go, okay. Uh, DigiKey.
+
+01:10:29.000 --> 01:10:31.000
+David Smith: Alright, RTMS.
+
+01:10:32.000 --> 01:10:38.000
+Jabber Bin KIbria: Oh, the BNO has the motion sensing too, orientation and motion sensing, that's good.
+
+01:10:38.000 --> 01:10:43.000
+David Smith: Good. Yeah, I saw that it had… um, so these are microphones.
+
+01:10:44.000 --> 01:10:59.000
+David Smith: 60 hertz to 20 kilohertz I2S microphone. They're MEMS, and they're Omnis, and they're designed to be built into a microphone array. And the way the way that microphone arrays work is that sound travels slow, and so.
+
+01:10:59.000 --> 01:11:14.000
+David Smith: we can get by measuring the distance of arrival time between 2 of the microphones. We learn something about the relative distance between the 2 of them, and if we add a 3rd mic, then we have a triangulation, and we can identify where it is exactly.
+
+01:11:14.000 --> 01:11:16.000
+David Smith: It's still.
+
+01:11:14.000 --> 01:11:17.000
+Sunima Dangol: Mmm, okay.
+
+01:11:16.000 --> 01:11:30.000
+David Smith: You know. So that that's an interesting area. When we get into line array of microphones which do more than just tell you what is being said. They tell you where it's being said in relationship to the mics. So that's an interesting.
+
+01:11:30.000 --> 01:11:32.000
+David Smith: type of a thing to look at.
+
+01:11:32.000 --> 01:11:47.000
+David Smith: I'm going to leave it open. I'll let you poke around and make some decisions. We still also need to do back to the microphone and make sure the microphone itself, just going right into USB, is able to be captured into these data packs.
+
+01:11:32.000 --> 01:11:34.000
+Sunima Dangol: That's interesting, yeah.
+
+01:11:47.000 --> 01:11:58.000
+David Smith: I want to be a little flexible about where this is. We have a lot of different parts that need to move forward. I'd rather that you were involved with something that was interesting for you at the moment.
+
+01:11:58.000 --> 01:12:00.000
+David Smith: Okay.
+
+01:11:58.000 --> 01:12:00.000
+Sunima Dangol: Okay.
+
+01:12:00.000 --> 01:12:20.000
+David Smith: Okay. It's 3:33. I want to thank you very much for, giving me the extra three minutes. I will talk to both of you individually as well. I'd like to sort of keep a 2:30 Tuesday. It's just a check in. Unless otherwise stated, even if it's five minutes and we say, yeah, we don't have much to say, at least we're touching base.
+
+01:12:20.000 --> 01:12:26.000
+David Smith: That will change in the new semester, of course. But for now, that's where we are.
+
+01:12:26.000 --> 01:12:28.000
+David Smith: Is that good?
+
+01:12:26.000 --> 01:12:28.000
+Sunima Dangol: Okay.
+
+01:12:28.000 --> 01:12:29.000
+Jabber Bin KIbria: Yep.
+
+01:12:28.000 --> 01:12:29.000
+Sunima Dangol: Yes.
+
+01:12:28.000 --> 01:12:46.000
+David Smith: Great. Okay, so I'm going to take what we spoke about. I'll pull the summaries. I will put some issues up for the two of you based on what we talked about. Of course, if you have issues or things you want to do, you are also totally allowed to be able to build issues.
+
+01:12:46.000 --> 01:12:54.000
+David Smith: and then I'll make sure that they end up that they end up on the project board, and I need to do a lot of cleanup on the project board. But anyway, that's where we are.
+
+01:12:54.000 --> 01:12:55.000
+David Smith: Okay.
+
+01:12:54.000 --> 01:12:55.000
+Sunima Dangol: Okay.
+
+01:12:54.000 --> 01:12:58.000
+Jabber Bin KIbria: Oh, um, it's a small fish.
+
+01:12:57.000 --> 01:12:58.000
+David Smith: Yes, of course.
+
+01:12:58.000 --> 01:13:03.000
+Jabber Bin KIbria: Can we use, uh, different types of ESP32, like, different sizes?
+
+01:13:03.000 --> 01:13:08.000
+David Smith: Yes, absolutely. The only reason I bought 10 of of this.
+
+01:13:08.000 --> 01:13:10.000
+David Smith: before realizing.
+
+01:13:10.000 --> 01:13:12.000
+David Smith: Why?
+
+01:13:12.000 --> 01:13:26.000
+David Smith: why did they build it so it doesn't fit into a breadboard? Or why do they not send it with its own breadboard? I mean, they have the mounting stuff. But yes, absolutely, Jabra, if you want to order different types of ESP32s.
+
+01:13:20.000 --> 01:13:22.000
+Jabber Bin KIbria: Yep.
+
+01:13:26.000 --> 01:13:44.000
+David Smith: Gesundheit. Just make sure… just make sure that they use the same operating system, right? I mean, they're all ESP32s. They're gonna use Arduino code, right? It's all Arduino. So, that's fine. Um, and we might find in certain types of sensors need more powerful, or less powerful, or smaller, or…
+
+01:13:32.000 --> 01:13:34.000
+Jabber Bin KIbria: Yeah, of course.
+
+01:13:35.000 --> 01:13:36.000
+Jabber Bin KIbria: Mm-hmm.
+
+01:13:44.000 --> 01:13:55.000
+David Smith: And we want to be able to go with that, and we'll probably also get some, uh, components that are involved that use Raspberry Pi, or, you know, other types, so we need to be flexible.
+
+01:13:55.000 --> 01:14:09.000
+David Smith: just, uh, yeah, just let me know what you… how you want to move forward, and absolutely, we can use other ESP32s. In fact, if you want to recommend some that are maybe smaller form factor, maybe I'll buy another 10 or something, just so we have it in inventory here as well.
+
+01:14:10.000 --> 01:14:19.000
+Jabber Bin KIbria: Perfect. So, yes, I have some orders that will come today. I'll check if that works and let you know.
+
+01:14:19.000 --> 01:14:34.000
+David Smith: Excellent! Great! Yeah. And as we said, you know, I you can invoice me. I'll write them up all at once. If you want invoice before Christmas, it has to get to me before I mean, you know, before holidays. I'm sorry, but if it is that.
+
+01:14:35.000 --> 01:14:38.000
+David Smith: is that I leave on the 18th.
+
+01:14:37.000 --> 01:14:39.000
+Jabber Bin KIbria: Okay.
+
+01:14:38.000 --> 01:14:46.000
+David Smith: So, anytime before the 17th, I can just… well, I mean, I guess we could do it remotely, either. I can… I can, uh…
+
+01:14:46.000 --> 01:14:49.000
+David Smith: What's it?
+
+01:14:49.000 --> 01:14:53.000
+David Smith: Zelle. I can Zelle it to you, for example, or…
+
+01:14:53.000 --> 01:14:58.000
+David Smith: I can give you cash. You know, however it is, we'll work it out.
+
+01:14:56.000 --> 01:14:59.000
+Jabber Bin KIbria: Uh, yes.
+
+01:14:59.000 --> 01:15:01.000
+Jabber Bin KIbria: We can figure that out later.
+
+01:15:00.000 --> 01:15:06.000
+David Smith: We can figure that out later. Okay, very good people. Thank you so much.
+
+01:15:05.000 --> 01:15:08.000
+Sunima Dangol: Thank you. Bye.
+
+01:15:07.000 --> 01:15:09.000
+Jabber Bin KIbria: Thank you for your time, Professor.
+
+01:15:07.000 --> 01:15:08.000
+David Smith: Do you see?
+
+01:15:08.000 --> 01:15:10.000
+David Smith: Bye.
+
+01:15:09.000 --> 01:15:11.000
+Jabber Bin KIbria: But…
