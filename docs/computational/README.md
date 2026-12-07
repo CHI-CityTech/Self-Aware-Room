@@ -37,7 +37,7 @@ Profile convention:
 
 ## Student Project Planning
 
-The [SAR Computational Internship Project Portfolio](SAR_Computational_Internship_Project_Portfolio.md) translates the layer architecture into candidate student and internship projects. It is a planning catalog, not a technical specification or approval of project scope.
+The [CST Computational Project Activities for SAR](../opportunities/SAR_CST_Project_Activities_2026F.md) translates the layer architecture into candidate CST student and internship projects. It is a planning guide, not a technical specification or approval of project scope.
 
 ## Streaming Profile Matrix (D01.02.xx)
 

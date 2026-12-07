@@ -191,7 +191,7 @@ When material is ready for adoption, submit it for review through a pull request
 - [Architecture orientation](../architecture/README.md)
 - [Technical Framework and System Architecture](../architecture/Self-Aware%20Room%20-%20Technical%20Framework%20%26%20System%20Architecture.md)
 - [Computational documentation](../computational/README.md)
-- [SAR Computational Internship Project Portfolio](SAR_Computational_Internship_Project_Portfolio.md)
+- [CST Computational Project Activities for SAR](../opportunities/SAR_CST_Project_Activities_2026F.md)
 - [General Computational Pipeline Specification](../computational/D01.01_SAR_General_Computational_Pipeline_Spec_V1.1_2026-07-27.md)
 - [Coherence, Correlation, and Integration Specification](../computational/D01.03_SAR_Coherence_Correlation_and_Integration_Detailed_Spec_V0_2026-07-28.md)
 - [Sensor documentation](../sensors/README.md)

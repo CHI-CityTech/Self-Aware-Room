@@ -1,19 +1,19 @@
-# SAR Computational Internship Project Portfolio
+# CST Computational Project Activities for SAR
 
-**Document type:** Student project and internship opportunity portfolio  
-**Project:** Self-Aware Room (SAR)  
-**Status:** Working portfolio; project scopes require confirmation before assignment  
-**Last updated:** 2026-11-09
+**Document type:** Student project and internship opportunity guide
+**Project:** Self-Aware Room (SAR)
+**Status:** Working guide; project scopes require confirmation before assignment
+**Last updated:** 2026-12-07
 
 ## 1. Purpose
 
-This portfolio translates the Self-Aware Room computational architecture into research and implementation opportunities for interns and student researchers, including students in data science, computer science, engineering, human-computer interaction, and related fields.
+This guide translates the Self-Aware Room computational architecture into research and implementation opportunities for Computer Systems Technology (CST) students, interns, and student researchers. It focuses on computational systems, software interfaces, data handling, networking, integration, and evaluation work that connects to CST study. CST is the primary audience, not an eligibility restriction; some projects may be better suited to or shared with students from Computer Engineering Technology (CET) or other disciplines.
 
-The portfolio is intentionally broader than an individual internship plan. SAR's computational layers and interfaces are still being specified, so opportunities are presented as candidate projects rather than approved requirements. As the architecture becomes more explicit, project owners can refine each opportunity into a scoped task with an accountable mentor, prerequisites, data access, acceptance criteria, and a realistic term-length deliverable.
+This is the detailed computational companion to the broader [CET Project Activities guide](SAR_CET_Project_Activities_2026F.md), which situates possible work across SAR and the CHI project ecosystem. Related activities are not separate assignments by default; use this guide when a computational project needs a more specific question, deliverable, dependency, and scope. SAR's computational layers and interfaces are still being specified, so opportunities are candidate projects rather than approved requirements. Project owners can refine each opportunity into a scoped task with an accountable mentor, prerequisites, data access, acceptance criteria, and a realistic term-length deliverable.
 
-The architectural starting point is [D01.01 - SAR General Computational Pipeline Specification](D01.01_SAR_General_Computational_Pipeline_Spec_V1.1_2026-07-27.md). Its layer names and responsibilities are the organizing framework here; this portfolio does not replace or amend those specifications.
+The architectural starting point is [D01.01 - SAR General Computational Pipeline Specification](../computational/D01.01_SAR_General_Computational_Pipeline_Spec_V1.1_2026-07-27.md). Its layer names and responsibilities are the organizing framework here; this guide does not replace or amend those specifications.
 
-## 2. How to use this portfolio
+## 2. How to use this guide
 
 Use the project ideas to:
 
@@ -44,7 +44,7 @@ L0 is source-adjacent capture and framing, potentially on constrained or distrib
 - **Question:** Under what conditions does a chosen edge source deliver complete, ordered, and timely frames?
 - **Work:** Generate or capture a controlled stream; measure loss, delay, ordering, reconnect behavior, and buffer pressure under documented conditions.
 - **Deliverables:** Reproducible test harness, metrics report, and recommendations for transport settings or acceptance thresholds.
-- **Good fit:** Data science, computer engineering, networking, or systems students.
+- **Good fit:** CST students interested in networking and systems reliability.
 - **Dependencies:** Defined source/frame identity and a test transport or device.
 
 #### L0-B. Lightweight edge data validation
@@ -137,7 +137,7 @@ L4A maps coherent evidence into structured interpretations. Projects should eval
 - **Question:** How well do existing deterministic rules work on representative positive, negative, ambiguous, and conflicting inputs?
 - **Work:** Build a labeled evaluation set; measure precision, recall, false-positive patterns, and indeterminate behavior.
 - **Deliverables:** Versioned test cases, evaluation script, results report, and recommendations for rule changes.
-- **Good fit:** Data science students interested in evaluation and classification.
+- **Good fit:** CST students interested in data handling, classification, and evaluation.
 
 #### L4A-B. Local AI model comparison for structured interpretation
 
@@ -264,7 +264,7 @@ Student work should use the repository's existing contribution and review practi
 
 These are example combinations, not fixed job descriptions.
 
-### Data science track: trustworthy room-state estimation
+### Data and evaluation track: trustworthy room-state estimation
 
 1. Start with data-quality characterization (L1/L2).
 2. Build timing-alignment fixtures and metrics (L3).
@@ -309,23 +309,23 @@ Before assigning an opportunity, a mentor and student should record:
 
 Prefer simulated or synthetic data while interfaces, policies, and access approvals are unsettled. If real sensor, audio, video, biometric, or other sensitive data is contemplated, do not collect or process it until the responsible project authorities approve the purpose, consent approach, access, security, and retention plan.
 
-## 8. Suggested portfolio evolution
+## 8. Suggested guide evolution
 
-This portfolio should evolve with the computational specifications rather than become a parallel source of technical requirements:
+This guide should evolve with the computational specifications rather than become a parallel source of technical requirements:
 
 1. Keep this file as the discoverable catalog of candidate student projects.
 2. When a project is selected, create its implementation tasks in the appropriate code/workstream area and its experiment plan or report under `experiments/` when applicable.
 3. Link a project to the relevant D01/D02/D03 specification and identify unresolved interface or policy decisions.
-4. Update this portfolio when a layer or contract changes enough to affect project feasibility.
+4. Update this guide when a layer or contract changes enough to affect project feasibility.
 5. Move a project into a formal specification only when its reusable requirements and decisions are reviewed and approved.
 
 For student program operations, use the [student project intake schema](../../operations/student_project_intake_spreadsheet_schema.md) and the Student Research repository's active cohort process. This document should be linked from that repository rather than copied as a second technical source of truth.
 
 ## 9. Related references
 
-- [D01.01 - General Computational Pipeline Specification](D01.01_SAR_General_Computational_Pipeline_Spec_V1.1_2026-07-27.md)
-- [D01.02 - Shared Streaming Contract](D01.02_SAR_Shared_Streaming_Contract_V1_2026-07-29.md)
-- [D01.03 - Coherence, Correlation, and Integration Specification](D01.03_SAR_Coherence_Correlation_and_Integration_Detailed_Spec_V0_2026-07-28.md)
-- [D03.01 - Sensor Intake Phase 1 Specification](D03.01_SAR_Sensor_Intake_Document_Phase_1.md)
-- [D04.03 - Computational Task, Dependency, Test, and Milestone Map](D04.03_SAR_Computational_Task_Dependency_Test_and_Milestone_Map_V1_2026-08-03.md)
+- [D01.01 - General Computational Pipeline Specification](../computational/D01.01_SAR_General_Computational_Pipeline_Spec_V1.1_2026-07-27.md)
+- [D01.02 - Shared Streaming Contract](../computational/D01.02_SAR_Shared_Streaming_Contract_V1_2026-07-29.md)
+- [D01.03 - Coherence, Correlation, and Integration Specification](../computational/D01.03_SAR_Coherence_Correlation_and_Integration_Detailed_Spec_V0_2026-07-28.md)
+- [D03.01 - Sensor Intake Phase 1 Specification](../computational/D03.01_SAR_Sensor_Intake_Document_Phase_1.md)
+- [D04.03 - Computational Task, Dependency, Test, and Milestone Map](../computational/D04.03_SAR_Computational_Task_Dependency_Test_and_Milestone_Map_V1_2026-08-03.md)
 - [Student Project Intake Spreadsheet Schema](../../operations/student_project_intake_spreadsheet_schema.md)

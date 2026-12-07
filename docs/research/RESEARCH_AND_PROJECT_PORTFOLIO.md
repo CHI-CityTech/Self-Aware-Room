@@ -16,7 +16,7 @@ Individual researcher workspaces retain their sources, analysis, evidence, and p
 
 ## Computational Projects and Opportunities
 
-The [SAR Computational Internship Project Portfolio](SAR_Computational_Internship_Project_Portfolio.md) catalogs candidate student and internship projects by computational layer. It is an opportunity/planning document, not a record that all projects have been assigned or completed. Audience-facing guides for CET and other contributors are collected separately in [docs/opportunities](../opportunities/README.md).
+The [CST Computational Project Activities guide](../opportunities/SAR_CST_Project_Activities_2026F.md) catalogs candidate CST student and internship projects by computational layer. It is an opportunity/planning document, not a record that all projects have been assigned or completed. Audience-facing guides for CET, CST, and other contributors are collected in [docs/opportunities](../opportunities/README.md).
 
 ## Experiments and Demonstrations
 

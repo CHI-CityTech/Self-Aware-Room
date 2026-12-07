@@ -6,10 +6,12 @@ These are opportunity guides, not job postings, assigned work, approved technica
 
 ## Opportunity Guides
 
+The guides have complementary roles: the CET guide is a broad, semester-facing entry point across SAR and the CHI project ecosystem; the CST guide gives more detailed candidate scopes for computational work organized by SAR pipeline layer. CET and CST identify primary audiences, not exclusive eligibility. Cross-disciplinary participation depends on project fit and scope.
+
 | Guide | Audience and focus | Status |
 | --- | --- | --- |
-| [CET Project Activities - SAR and the CHI Project Ecosystem](CET_Project_Activities_SAR_Draft.md) | Working set of possible activities for Computer Engineering Technology and other qualified majors, connected to SAR and related CHI projects. | Working draft; availability and project scope require confirmation. |
-| [SAR Computational Internship Project Portfolio](../research/SAR_Computational_Internship_Project_Portfolio.md) | Candidate computational projects organized around SAR pipeline layers and capabilities. | Working portfolio; scopes require confirmation before assignment. |
+| [CET Project Activities - SAR and the CHI Project Ecosystem](SAR_CET_Project_Activities_2026F.md) | Possible activities for Computer Engineering Technology and other qualified majors, connected to SAR and related CHI projects. | Finalized 2026 guide; hardware availability and project scope require confirmation. |
+| [CST Computational Project Activities for SAR](SAR_CST_Project_Activities_2026F.md) | Candidate computational projects for Computer Systems Technology students, organized around SAR pipeline layers and capabilities. | Working guide; scopes require confirmation before assignment. |
 
 This catalog may grow to include opportunities for production, technical operations, installation, artistic practice, and other forms of contribution. Add a separate guide when there is a distinct audience or purpose; do not create one file per role when a shared guide is clearer.
 
