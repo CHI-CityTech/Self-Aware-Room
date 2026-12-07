@@ -7,21 +7,23 @@ This index describes the documentation hierarchy for Self-Aware Room and points 
 The SAR documentation hierarchy distinguishes research questions from the architecture and technical tracks that implement capabilities used to investigate them.
 
 1. Research track: [research/README.md](research/README.md)
-2. Executive track: [executive/01_Self-Aware Room - Executive Brief.md](executive/01_Self-Aware%20Room%20-%20Executive%20Brief.md)
-3. Architecture track: [architecture/README.md](architecture/README.md)
-4. Computational track: [computational/README.md](computational/README.md)
-5. Audio track: [audio/README.md](audio/README.md)
-6. Video track: [video/README.md](video/README.md)
-7. Sensors track: [sensors/README.md](sensors/README.md)
-8. Structure track: [structure/README.md](structure/README.md)
-9. Shared assets: [assets](assets)
-10. Historical drafts: [archive](archive)
+2. Opportunities catalog: [opportunities/README.md](opportunities/README.md)
+3. Executive track: [executive/01_Self-Aware Room - Executive Brief.md](executive/01_Self-Aware%20Room%20-%20Executive%20Brief.md)
+4. Architecture track: [architecture/README.md](architecture/README.md)
+5. Computational track: [computational/README.md](computational/README.md)
+6. Audio track: [audio/README.md](audio/README.md)
+7. Video track: [video/README.md](video/README.md)
+8. Sensors track: [sensors/README.md](sensors/README.md)
+9. Structure track: [structure/README.md](structure/README.md)
+10. Shared assets: [assets](assets)
+11. Historical drafts: [archive](archive)
 
 Experiment reports are maintained separately under the repository-level experiments/ track and must use experiment reference IDs (EYY.MM.DD#NN).
 
 The relationship among the tracks is:
 
 - Research: what are we trying to discover?
+- Opportunities: how can people contribute?
 - Architecture: how is the overall system organized?
 - Technical tracks: how are capabilities implemented?
 - Experiments: what evidence are we generating?

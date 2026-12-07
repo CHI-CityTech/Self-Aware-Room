@@ -163,13 +163,35 @@ Related Avenue(s) of Inquiry:
 
 The [experiments index](../../experiments/README.md) remains the canonical guide to experiment status, evidence, and promotion.
 
+## Issue-Scoped Research Workspaces
+
+Researchers may organize issue-related working material under their researcher folder:
+
+```text
+docs/research/<Researcher>/SAR_Issue_<number>_<short-topic>/
+  README.md
+  sources/       # optional
+  analysis/      # optional
+  evidence/      # optional
+  proposal/      # optional
+```
+
+Use the GitHub issue as the work item's tracker and link it from the workspace README. The README should identify the research question, scope, current status, sources, methods or analysis, evidence, conclusions or recommendations, and proposed canonical destination where applicable. Keep the structure proportional to the work; a small issue may need only the README and a few supporting files.
+
+These workspaces are provisional research records, not canonical SAR policy or specifications. Preserve source attribution and version/context for evidence. Link to existing canonical documents instead of copying them unless a snapshot is needed for reproducibility. Distinguish findings and recommendations from approved decisions, and record unresolved questions rather than silently changing normative material.
+
+When material is ready for adoption, submit it for review through a pull request. Update the appropriate canonical document only after review and approval, and retain a link between the issue workspace and the canonical change. Researchers should work on their own branches and avoid committing directly to the shared branch.
+
 ## Related Documentation
 
 - [SAR documentation index](../README.md)
+- [SAR Research and Project Portfolio](RESEARCH_AND_PROJECT_PORTFOLIO.md)
+- [SAR Opportunities catalog](../opportunities/README.md)
 - [Executive Brief](../executive/01_Self-Aware%20Room%20-%20Executive%20Brief.md)
 - [Architecture orientation](../architecture/README.md)
 - [Technical Framework and System Architecture](../architecture/Self-Aware%20Room%20-%20Technical%20Framework%20%26%20System%20Architecture.md)
 - [Computational documentation](../computational/README.md)
+- [SAR Computational Internship Project Portfolio](SAR_Computational_Internship_Project_Portfolio.md)
 - [General Computational Pipeline Specification](../computational/D01.01_SAR_General_Computational_Pipeline_Spec_V1.1_2026-07-27.md)
 - [Coherence, Correlation, and Integration Specification](../computational/D01.03_SAR_Coherence_Correlation_and_Integration_Detailed_Spec_V0_2026-07-28.md)
 - [Sensor documentation](../sensors/README.md)
