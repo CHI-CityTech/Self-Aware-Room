@@ -1,7 +1,7 @@
 # CET Project Activities
-## Self-Aware Room and the CHI project ecosystem
+## Self-Aware Room and the CHI project ecosystem  
 
-*Working draft · December 2026 · Center for Holistic Integration, City Tech*
+December 2026 · Center for Holistic Integration, City Tech*
 
 At City Tech’s Center for Holistic Integration (CHI), Computer Engineering Technology students contribute to ongoing collaborative research. CHI meta-projects evolve across semesters as students and faculty build on prior work. The Self-Aware Room is one place to contribute. A student might compare sensors, develop a software interface, or test how separate systems communicate. Each contribution can give the next researcher something to use, evaluate, or extend.
 The Self-Aware Room (SAR) is a reconfigurable research environment for studying how a space observes activity, represents what it observes, interprets that information, and decides whether and how to respond. It puts ideas from Balanced Blended Space and the Blended Classroom into practice across physical, virtual, and conceptual spaces. For a Computer Engineering Technology student, a good starting point may be extending or evaluating an existing prototype, comparing available sensors, investigating a timing problem, or testing a data interface.
