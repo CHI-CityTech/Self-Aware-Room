@@ -1,0 +1,51 @@
+{
+  "example_only": true,
+  "note": "Illustrative registry for the Issue 35 prototype. The sensor_uid follows the Issue 22 V2 candidate format but is not an allocated or approved ID. Source IDs are readable placeholders, not proposed IDs. Asset and inventory facts are unverified.",
+  "policy_under_test": "Issue 22 UID proposal V2 (2026-10-31), not approved",
+  "sensors": [
+    {
+      "sensor_uid": "sar-sensor-3fb0045c-d18d-4ef9-8835-b91e8cd87446",
+      "sensor_label": "BME680 custom breakout 01",
+      "sensor_model": "Bosch BME680",
+      "component_boundary": "one BME680 die soldered to one custom breakout PCB; serviced and replaced as one unit",
+      "asset_id": null,
+      "inventory_verification": "unverified",
+      "lifecycle_status": "proposed",
+      "effective_from": "2026-11-11T00:00:00Z",
+      "producer": {
+        "source_node_id": "esp32_env_01",
+        "local_source_id": "bme680_01"
+      },
+      "modality": "environmental",
+      "profile_doc": "D01.02.06",
+      "calibration_ref": null,
+      "streams": [
+        {
+          "source_id": "bme680_01.temperature",
+          "observed_property": "air_temperature",
+          "payload_key": "temperature_c",
+          "unit": "Cel"
+        },
+        {
+          "source_id": "bme680_01.relative_humidity",
+          "observed_property": "relative_humidity",
+          "payload_key": "relative_humidity_pct",
+          "unit": "%"
+        },
+        {
+          "source_id": "bme680_01.pressure",
+          "observed_property": "barometric_pressure",
+          "payload_key": "pressure_hpa",
+          "unit": "hPa"
+        },
+        {
+          "source_id": "bme680_01.gas_resistance",
+          "observed_property": "voc_gas_resistance",
+          "payload_key": "gas_resistance_ohm",
+          "unit": "Ohm",
+          "valid_when": {"payload_key": "gas_heater_stable", "equals": true}
+        }
+      ]
+    }
+  ]
+}
