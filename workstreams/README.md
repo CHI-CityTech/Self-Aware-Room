@@ -20,3 +20,7 @@ Each stream should maintain:
 3. dependencies
 4. current risks
 5. handoff notes
+
+## Contributor Records
+
+- [gabriel-aguilar](gabriel-aguilar): Gabriel A. Aguilar, SAR Systems Integration Internship (Fall 2026): QLab and TouchDesigner integration tests, SAR OSC Command Ruleset, Aquila, Agora, Xenoculture, CHI style guide, journals and final package.

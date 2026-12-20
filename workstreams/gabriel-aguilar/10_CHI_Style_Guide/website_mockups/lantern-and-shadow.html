@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" class="lantern"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CHI — Lantern and Shadow</title>
+<meta name="claude:search" content="Concept mockup of the Center for Holistic Integration (CHI) website at City Tech, styled in the Lantern and Shadow brand direction. A single scrolling site with mission, student engagement, metaprojects, collaboration, history and team, using text from the current CHI site and assets cut from the brand guidelines sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--text);overflow-x:clip}
+img{max-width:100%;display:block}a{color:inherit}h1,h2,h3{font-family:var(--display);font-weight:500;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,52px);line-height:1.05}h3{font-size:21px;line-height:1.2}p{margin:0}
+ul{list-style:none;margin:0;padding:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(56px,8vw,112px) 0}
+.mock{font:13px/1.4 var(--text);text-align:center;padding:7px 12px;background:var(--ink);color:var(--bg)}
+.mock a{text-decoration:underline}
+.top{position:sticky;top:0;z-index:20;background:var(--bar)}
+.top .wrap{display:flex;align-items:center;gap:24px;min-height:70px;flex-wrap:wrap;padding-block:8px}
+.top .lock{height:52px;width:auto}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 22px;margin-left:auto;font-size:15px}
+.top nav a{text-decoration:none;padding:10px 0}.top nav a:hover{color:var(--accent)}
+.cta{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:var(--r,0);background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:500}
+.cta.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(28px,5vw,72px)}
+.lead{font-size:clamp(19px,1.8vw,22px);line-height:1.55}
+.goals,.ic,.projects,.team{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));margin-top:40px}
+.goals p,.ic p,.projects p,.team p,.hist p{margin-top:8px;color:var(--muted)}
+.code{font:500 13px/1 var(--mono,var(--text));letter-spacing:.04em;color:var(--accent)}
+.hist{margin-top:40px;display:grid;gap:0}.hist li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 24px;padding:22px 0;border-top:1px solid var(--line)}
+.hist time{grid-row:span 2;font-family:var(--display);font-size:20px;color:var(--accent)}
+.hook{font-family:var(--display);font-size:clamp(28px,3.6vw,44px);line-height:1.1;margin:40px 0 10px}
+.bsp{margin-top:36px;padding:clamp(24px,3vw,40px);background:var(--panel);border-radius:var(--r,0)}
+.bsp h3{margin-bottom:10px}
+.apps{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));margin-top:36px}
+.apps img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r,0)}figure{margin:0}figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+footer{padding:72px 0 40px}footer .wrap{display:grid;gap:36px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:start}
+footer .flock{max-width:340px}footer .haiku span{display:block}footer small{display:block;margin-top:36px;color:var(--muted);font-size:13px}
+.icons{max-width:560px;margin-top:28px}
+@media(max-width:700px){.hist li{grid-template-columns:1fr;gap:4px}.hist time{grid-row:auto}.top nav{margin-left:0;font-size:14px}.top .lock{height:42px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+:root{--bg:#F3EBDE;--bar:#F3EBDEf2;--ink:#1E1A17;--muted:#5d5148;--accent:#9E2A2B;--on-accent:#F5EBDD;--panel:#efe2cf;--line:#d9c7ae;--display:'Cormorant Garamond',Georgia,serif;--text:'Work Sans',system-ui,sans-serif}
+body{border:1px solid #9E2A2B;outline:10px solid var(--bg);margin:10px}
+.top{border-bottom:1px solid #9E2A2B}.top .lock{height:78px}.top img{mix-blend-mode:darken}
+h2{font-weight:600}
+.hero{background:radial-gradient(ellipse at 50% 55%,#3b4a70 0,#2E3A59 45%,#1c2236 100%);color:#F5EBDD;text-align:center;padding:64px 0 0;overflow:hidden}
+.hero h1{font-size:clamp(42px,6vw,78px);line-height:1;font-weight:600}
+.hero .hk{margin:18px 0 0;font-family:var(--display);font-style:italic;font-size:23px;color:#f2d7a8}
+.stage{position:relative;margin:44px auto 0;width:min(760px,92%);aspect-ratio:16/9}
+.stage .screen{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 48%,#ffe3ad 0,#F2A541 38%,#b86d22 70%,#3a2417 100%);border:10px solid #1E1A17;border-bottom:0;box-shadow:0 0 80px #F2A54188;animation:flick 5s ease-in-out infinite}
+@keyframes flick{50%{filter:brightness(1.07)}}
+.stage img{position:absolute;left:50%;top:50%;width:46%;transform:translate(-50%,-50%);mix-blend-mode:darken;border-radius:50%;-webkit-mask:radial-gradient(circle closest-side,#000 80%,transparent 92%);mask:radial-gradient(circle closest-side,#000 80%,transparent 92%)}
+.btns{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:28px}.hero .cta.ghost{color:#F5EBDD}
+.hero .floor{height:46px;background:linear-gradient(#1E1A17,#2E3A59)}
+.s-mission .wrap,.s-goals h2,.s-projects h2,.s-collab h2,.s-history h2,.s-team h2,.s-engage h2{text-align:center}
+.s-mission h2::after,.s-goals h2::after,.s-engage h2::after,.s-projects h2::after,.s-collab h2::after,.s-history h2::after,.s-team h2::after{content:"";display:block;width:60px;height:1px;background:#9E2A2B;margin:18px auto 0}
+.goals li,.ic li,.team li{text-align:center;padding:28px 22px;background:linear-gradient(#fff6e6,#F5EBDD);border:1px solid var(--line);box-shadow:0 18px 30px -24px #F2A541}
+.s-goals,.s-history{background:#efe2cf}
+.projects li{padding:24px;border-top:1px solid #9E2A2B}
+.hook{text-align:center;color:#9E2A2B}.s-engage .muted{text-align:center}
+.bsp{background:#2E3A59;color:#F5EBDD}.bsp h3{color:#F2A541}
+.fellows{margin:36px auto 0;max-width:62ch;text-align:center}.fellows p{margin-top:8px;color:var(--muted)}
+.icons{margin:40px auto 0;mix-blend-mode:darken}
+footer{background:#efe2cf;border-top:1px solid #9E2A2B}footer img{mix-blend-mode:darken}
+
+</style></head><body>
+<div class="mock">Concept mockup · Style guide 04: Lantern and Shadow · Text from the current CHI site · <a href="index.html">All four mockups</a></div>
+<header class="top"><div class="wrap"><a href="#top" aria-label="Center for Holistic Integration home"><img class="lock" src="assets/lantern-lockup.jpg" alt="CHI — Center for Holistic Integration"></a><nav><a href="#mission">Mission</a><a href="#engage">Student Engagement</a><a href="#projects">Metaprojects</a><a href="#collab">Collaboration</a><a href="#history">History</a><a href="#team">Team</a></nav></div></header>
+<main id="top">
+<section class="hero"><div class="wrap"><h1>Center for Holistic Integration</h1>
+<p class="hk">Merging paths converge · Skills weave an intertwined tale · CHI reflects, then grows</p>
+<div class="btns"><a class="cta" href="#engage" style="background:#F2A541;color:#1E1A17">Join a meta-project</a><a class="cta ghost" href="#history">Shedding Light</a></div>
+<div class="stage"><div class="screen"></div><img src="assets/lantern-mark.jpg" alt="The CHI mark glowing on a backlit paper screen"></div></div><div class="floor"></div></section>
+<section id="mission" class="band s-mission"><div class="wrap two">
+<div><h2>Mission</h2><p class="lead" style="margin-top:22px">The Center for Holistic Integration (CHI) at City Tech promotes the transformative potential of interdisciplinary collaboration and meta-integrative activities, empowers student engagement, and produces tangible outcomes in academic, artistic, and commercial environments. Our mission is to explore the interconnectedness of knowledge, disciplines, and cultures; transition integration from a tool to a meaningful, ambitious goal; and so create a dynamic academic landscape that connects the many disciplines our students study.</p></div>
+<div><h2>Vision</h2><p class="lead" style="margin-top:22px">CHI envisions a future where interdisciplinary and meta-disciplinary collaborations become central to academic growth and transcend traditional barriers of siloed knowledge. We aspire to contribute to an academic landscape that does not just mirror, but actively enhances, the dynamic interplay of ideas and disciplines in our multifaceted world, and thus help to foster a thriving, interconnected community of lifelong learners.</p></div></div></section>
+<section id="integration" class="band s-goals"><div class="wrap"><h2>Meta-Integration</h2><ul class="goals"><li><h3>Foster Interdisciplinary Collaboration</h3><p>Create a platform for engagement and exploration of integrative activities.</p></li><li><h3>Advocate for Meta-integrative Activities</h3><p>Champion meta-integration as a pivotal approach across various fields.</p></li><li><h3>Empower Student Engagement</h3><p>Provide opportunities for student participation in research, projects, courses, seminars, and mentorship programs aligning with CHI&#x27;s vision.</p></li><li><h3>Generate Tangible Outcomes</h3><p>Produce research findings, curricula, publications, creative performances, conferences, marketable products, and businesses.</p></li></ul></div></section>
+<section id="engage" class="band s-engage"><div class="wrap">
+<h2>Student Engagement</h2><p class="lead" style="margin-top:22px;max-width:62ch">At CHI, we’re here to help you connect your ideas with bigger opportunities. You don’t have to squeeze your work into someone else’s project. Instead, we make space for your research to grow inside larger Meta-Projects—so your goals stay yours while linking up with a wider community across every discipline.</p>
+<p class="hook">Keep your idea. Plug into something bigger.</p><p class="muted">Credits, portfolios, showcases, and publications flow from there.</p>
+<div class="two" style="margin-top:36px"><p>A meta-project is a big, shared umbrella where many smaller projects can live. You bring your own topic, methods, and outcomes; CHI helps you connect them to a larger frame so they reach further—without changing your original intent. That’s meta-integration: your goals stay yours while your work links into a broader ecosystem.</p>
+<div class="bsp"><h3>For example: Blended Shadow Puppet (BSP)</h3><p>BSP is a long-running meta-project that honors Javanese Wayang Kulit (shadow puppetry) while reinterpreting it with contemporary media. Students join the central theatrical production and contribute from their own disciplines: some hand-craft shadow puppets and staging rigs; others design virtual puppets and scenes; fashion/textile makers prototype projection-ready fabrics; engineers create the systems that run the show; writers, composers, and artists expand a shared fictive universe that spans stage, comics, games, VR/AR.</p></div></div>
+<p class="lead" style="margin-top:36px"><strong>Bottom line: meta-projects let your work stand on its own—and stand together.</strong></p></div></section>
+<section id="projects" class="band s-projects"><div class="wrap"><h2>Metaprojects</h2>
+<p class="lead" style="margin-top:22px;max-width:70ch">CHI meta-projects champion inclusivity, encouraging contributions across disciplines and viewpoints while preserving the outcomes of individual goals. Participation is voluntary, fostering curiosity-driven engagement. Meta-projects are designed to integrate activities from as wide a set of disciplines as possible, to utilize existing resources when possible, and to work within a modular environment to ensure overall project resilience.</p><ul class="projects"><li><span class="code">BBS</span><h3>Balanced Blended Space</h3><p>A framework integrating physical, virtual, and conceptual spaces, tested in the performing arts.</p></li><li><span class="code">AI</span><h3>Collaborative AI</h3><p>AI as a partner rather than a tool: co-authoring writing, design, scoring, and show control.</p></li><li><span class="code">CHIIDS</span><h3>Integrated Digital System</h3><p>The digital backbone that connects CHI&#x27;s people, projects, and media.</p></li><li><span class="code">UN</span><h3>UNESCO</h3><p>Investigations in the integration of UNESCO heritage.</p></li><li><span class="code">CP</span><h3>Cultural Popups</h3><p>Pop-up events that bring cultural traditions and new media to campus.</p></li><li><span class="code">CU</span><h3>Curriculum</h3><p>Syllabi and courses, from AI ethics to physics for non-physics majors.</p></li></ul>
+<img class="icons" src="assets/lantern-icons.jpg" alt=""></div></section>
+<section id="collab" class="band s-collab"><div class="wrap"><h2>Interdisciplinary Collaboration</h2><ul class="ic"><li><h3>Collaboration Begins with People and Space</h3><p>Integration requires both people and space. CHI creates shared environments—physical, virtual, and conceptual—where collaboration is always voluntary and grounded in authentic disciplinary practice.</p></li><li><h3>Open to Every Discipline—By Design</h3><p>We do not claim that every discipline participates in every project; we design our system so that any discipline can participate.</p></li><li><h3>Meta-Projects Enable Authentic Participation</h3><p>A mathematician, designer, engineer, artist, business strategist, or AI collaborator can all enter the same framework on their own terms.</p></li><li><h3>Free to Extend Across Institutions</h3><p>Contributors worldwide can participate without shared curriculum or bureaucracy. This openness deepens cultural, methodological, and conceptual diversity.</p></li></ul>
+<div class="fellows"><h3>The CHI Fellows</h3><p>CHI runs on its Fellows: faculty, students, researchers, and professionals who engage, lead and mentor. Their work spans disciplines and boundaries, each choosing how to contribute to our ecosystem: one built for openness, continuity, and meaningful integration.</p></div>
+<div class="apps"><figure><img src="assets/lantern-screen.jpg" alt="Backlit theater screen"><figcaption>Backlit theater screen</figcaption></figure><figure><img src="assets/lantern-ticket.jpg" alt="Festival ticket"><figcaption>Festival ticket</figcaption></figure><figure><img src="assets/lantern-pattern.jpg" alt="Layered silhouette pattern"><figcaption>Layered silhouette pattern</figcaption></figure></div></div></section>
+<section id="history" class="band s-history"><div class="wrap"><h2>History</h2><ul class="hist"><li><time>2022</time><h3>Pre-launch</h3><p>Building an infrastructure of ideas, collaborators, and resources, from which a critical mass could spring.</p></li><li><time>Summer 2023</time><h3>The Proposal</h3><p>Plan in the fall, build in the spring, pilot in summer/fall 2024, and expand continuously thereafter.</p></li><li><time>Spring 2024</time><h3>Pilot launch</h3><p>CHI opened its doors to its first meta-project: supporting the CUNY Anti-Hate campaign.</p></li><li><time>May 2</time><h3>“Shedding Light”</h3><p>The City Tech Anti-Hate Celebration, CHI&#x27;s first major festival.</p></li><li><time>Fall 2025</time><h3>Meta-project configuration</h3><p>BBS, Collaborative AI, CHIIDS, UNESCO, Cultural Popups, and Curriculum.</p></li></ul></div></section>
+<section id="team" class="band s-team"><div class="wrap"><h2>Team</h2><ul class="team"><li><h3>Dr. David B. Smith</h3><p>Artistic Director</p></li><li><h3>Dr. Ann Delilkan</h3><p>Managing Director</p></li><li><h3>Chris Swift</h3><p>Humanities</p></li><li><h3>Nazanin Munroe</h3><p>Business/Textiles</p></li></ul>
+<p style="margin-top:28px;color:var(--muted)">Student participants are listed in the CHI Student Collaborators document.</p></div></section>
+</main>
+<footer><div class="wrap">
+<img class="flock" src="assets/lantern-lockup.jpg" alt="CHI — Center for Holistic Integration">
+<div class="haiku"><h3 style="margin-bottom:12px">Find us in Room LG-038</h3><p>300 Jay Street #LG-38, Brooklyn, NY 11201</p><p style="margin-top:14px">Questions? adelilkan@citytech.cuny.edu or dsmith@citytech.cuny.edu</p></div>
+<div><p class="haiku"><span>Merging paths converge</span><span>Skills weave an intertwined tale</span><span>CHI reflects, then grows</span></p><small>Concept mockup for the Lantern and Shadow direction. Images cut from the CHI brand guidelines sheets.</small></div>
+</div></footer>
+</body></html>
